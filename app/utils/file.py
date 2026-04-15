@@ -6,7 +6,7 @@ from typing import Optional, Tuple, List, Dict, Any
 import mimetypes
 from datetime import datetime, timedelta
 
-from app.core.logger import log_info, log_error, log_warning
+from app.core.logger import log_info, log_error, log_warning, log_debug
 from app.core.config import settings
 
 
@@ -31,41 +31,63 @@ class FileUtils:
     def is_video_file(file_path: Path) -> bool:
         """检查文件是否为视频文件"""
         if not file_path.exists():
+            log_debug(f"文件不存在: {file_path}")
             return False
         
         # 检查扩展名
         ext = file_path.suffix.lower()
+        log_debug(f"检查文件扩展名: {ext}, 支持的格式: {settings.SUPPORTED_VIDEO_FORMATS}")
+        
         if ext in settings.SUPPORTED_VIDEO_FORMATS:
+            log_debug(f"扩展名匹配: {ext} 在支持列表中")
             return True
+        else:
+            log_debug(f"扩展名不匹配: {ext} 不在支持列表中")
         
         # 检查MIME类型
         mime_type, _ = mimetypes.guess_type(str(file_path))
+        log_debug(f"MIME类型: {mime_type}")
+        
         if mime_type and mime_type.startswith('video/'):
+            log_debug(f"MIME类型匹配: {mime_type} 是视频类型")
             return True
         
+        log_debug(f"文件不是视频文件: {file_path}")
         return False
     
     @staticmethod
     def validate_video_file(file_path: Path) -> Tuple[bool, Optional[str]]:
         """验证视频文件"""
         try:
+            log_debug(f"开始验证视频文件: {file_path}")
+            
             # 检查文件是否存在
             if not file_path.exists():
+                log_debug(f"文件不存在: {file_path}")
                 return False, "File does not exist"
             
             # 检查文件大小
             file_size = file_path.stat().st_size
+            log_debug(f"文件大小: {file_size} 字节, 限制: {settings.MAX_UPLOAD_SIZE} 字节")
+            
             if file_size > settings.MAX_UPLOAD_SIZE:
+                log_debug(f"文件大小超过限制: {file_size} > {settings.MAX_UPLOAD_SIZE}")
                 return False, f"File size exceeds limit: {file_size} > {settings.MAX_UPLOAD_SIZE}"
             
             # 检查是否为视频文件
+            log_debug(f"检查是否为视频文件...")
             if not FileUtils.is_video_file(file_path):
+                log_debug(f"不是视频文件: {file_path}")
                 return False, "File is not a supported video format"
+            
+            log_debug(f"是视频文件，检查可读性...")
             
             # 检查文件是否可读
             if not os.access(file_path, os.R_OK):
+                log_debug(f"文件不可读: {file_path}")
                 return False, "File is not readable"
             
+            log_debug(f"视频文件验证通过: {file_path}")
             return True, None
             
         except Exception as e:

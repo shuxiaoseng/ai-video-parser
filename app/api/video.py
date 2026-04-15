@@ -5,7 +5,7 @@ from typing import Dict, Any, Optional
 from fastapi import APIRouter, UploadFile, File, HTTPException, BackgroundTasks
 from fastapi.responses import JSONResponse
 
-from app.core.logger import log_info, log_error, log_warning
+from app.core.logger import log_info, log_error, log_warning, log_debug
 from app.core.config import settings
 from app.utils.file import FileUtils
 from app.utils.ffmpeg import FFmpegWrapper
@@ -37,8 +37,10 @@ async def upload_video(
         # 生成任务ID
         task_id = str(uuid.uuid4())
         
-        # 验证文件类型
-        if not FileUtils.is_video_file(Path(file.filename)):
+        # 检查文件扩展名（简单的扩展名检查，因为文件还没有保存）
+        file_ext = Path(file.filename).suffix.lower()
+        if file_ext not in settings.SUPPORTED_VIDEO_FORMATS:
+            log_error(f"文件扩展名不支持: {file.filename}, 扩展名: {file_ext}, 支持的格式: {settings.SUPPORTED_VIDEO_FORMATS}")
             raise HTTPException(
                 status_code=400,
                 detail=f"不支持的文件类型。支持的类型：{', '.join(settings.SUPPORTED_VIDEO_FORMATS)}"
@@ -147,6 +149,34 @@ async def list_tasks(status: Optional[TaskStatus] = None):
             "count": len(tasks),
             "tasks": list(tasks.values())
         }
+
+
+@router.get("/uploaded-files")
+async def list_uploaded_files():
+    """列出所有已上传的视频文件"""
+    try:
+        files = []
+        
+        if settings.UPLOAD_DIR.exists():
+            for file_path in settings.UPLOAD_DIR.glob("*"):
+                if file_path.is_file() and FileUtils.is_video_file(file_path):
+                    stat = file_path.stat()
+                    files.append({
+                        "filename": file_path.name,
+                        "size": stat.st_size,
+                        "created": stat.st_ctime,
+                        "modified": stat.st_mtime,
+                        "path": str(file_path)
+                    })
+        
+        return {
+            "count": len(files),
+            "files": sorted(files, key=lambda x: x["modified"], reverse=True)
+        }
+        
+    except Exception as e:
+        log_error(f"Failed to list uploaded files: {str(e)}")
+        raise HTTPException(status_code=500, detail=f"获取文件列表失败: {str(e)}")
 
 
 @router.delete("/task/{task_id}")
@@ -278,6 +308,7 @@ async def process_video_task(
         
         # 7. 整理结果
         import time
+        from datetime import datetime
         processing_time = time.time() - tasks[task_id]["created_at"]
         
         result = VideoAnalysisResult(
@@ -289,7 +320,7 @@ async def process_video_task(
             script=script_sections,
             copywriting=copywriting,
             processing_time=processing_time,
-            created_at=time.strftime("%Y-%m-%d %H:%M:%S", time.localtime())
+            created_at=datetime.now()
         )
         
         # 更新任务结果
@@ -312,42 +343,65 @@ async def process_video_task(
 
 @router.post("/extract-frame")
 async def extract_video_frame(
-    file: UploadFile = File(...),
+    file: Optional[UploadFile] = File(None),
+    filename: Optional[str] = None,
     timestamp: float = 2.0
 ):
     """
     上传视频并截取指定时间点的帧
     
     Args:
-        file: 视频文件
+        file: 视频文件（可选，与filename二选一）
+        filename: 已上传的文件名（可选，与file二选一）
         timestamp: 时间点（秒），默认第2秒
     
     Returns:
         包含图片信息的JSON响应
     """
     try:
-        log_info(f"提取视频帧请求: {file.filename}, 时间点: {timestamp}s")
+        # 参数验证
+        if file and filename:
+            raise HTTPException(status_code=400, detail="不能同时提供file和filename参数")
+        if not file and not filename:
+            raise HTTPException(status_code=400, detail="必须提供file或filename参数")
         
-        # 验证文件类型
-        if not FileUtils.is_video_file(Path(file.filename)):
-            raise HTTPException(
-                status_code=400,
-                detail=f"不支持的文件类型。支持的类型：{', '.join(settings.SUPPORTED_VIDEO_FORMATS)}"
-            )
-        
-        # 生成唯一文件名
-        unique_filename = FileUtils.generate_unique_filename(file.filename, "video")
-        video_path = settings.UPLOAD_DIR / unique_filename
-        
-        # 保存上传的文件
-        if not FileUtils.save_uploaded_file(file, video_path):
-            raise HTTPException(status_code=500, detail="文件保存失败")
-        
-        # 验证视频文件
-        is_valid, error_msg = FileUtils.validate_video_file(video_path)
-        if not is_valid:
-            video_path.unlink(missing_ok=True)  # 删除无效文件
-            raise HTTPException(status_code=400, detail=error_msg)
+        if file:
+            log_info(f"提取视频帧请求（新上传）: {file.filename}, 时间点: {timestamp}s")
+            
+            # 验证文件类型
+            if not FileUtils.is_video_file(Path(file.filename)):
+                raise HTTPException(
+                    status_code=400,
+                    detail=f"不支持的文件类型。支持的类型：{', '.join(settings.SUPPORTED_VIDEO_FORMATS)}"
+                )
+            
+            # 生成唯一文件名
+            unique_filename = FileUtils.generate_unique_filename(file.filename, "video")
+            video_path = settings.UPLOAD_DIR / unique_filename
+            
+            # 保存上传的文件
+            if not FileUtils.save_uploaded_file(file, video_path):
+                raise HTTPException(status_code=500, detail="文件保存失败")
+            
+            # 验证视频文件
+            is_valid, error_msg = FileUtils.validate_video_file(video_path)
+            if not is_valid:
+                video_path.unlink(missing_ok=True)  # 删除无效文件
+                raise HTTPException(status_code=400, detail=error_msg)
+        else:
+            log_info(f"提取视频帧请求（已上传）: {filename}, 时间点: {timestamp}s")
+            
+            # 使用已上传的文件
+            video_path = settings.UPLOAD_DIR / filename
+            if not video_path.exists():
+                raise HTTPException(status_code=404, detail=f"文件不存在: {filename}")
+            
+            unique_filename = filename
+            
+            # 验证视频文件
+            is_valid, error_msg = FileUtils.validate_video_file(video_path)
+            if not is_valid:
+                raise HTTPException(status_code=400, detail=error_msg)
         
         # 获取视频信息
         video_info = FFmpegWrapper.get_video_info(video_path)
@@ -408,16 +462,18 @@ async def extract_video_frame(
         
         return JSONResponse(content=response_data)
         
-    except HTTPException:
+    except HTTPException as he:
+        log_error(f"视频帧截取HTTP异常: {he.detail}")
         raise
     except Exception as e:
-        log_error(f"视频帧截取失败: {str(e)}")
+        log_error(f"视频帧截取失败: {str(e)}", exc_info=True)
         raise HTTPException(status_code=500, detail=f"视频帧截取失败: {str(e)}")
 
 
 @router.post("/extract-frames")
 async def extract_video_frames(
-    file: UploadFile = File(...),
+    file: Optional[UploadFile] = File(None),
+    filename: Optional[str] = None,
     frame_interval: float = 1.0,
     max_frames: int = 20,
     specific_times: Optional[str] = None
@@ -426,7 +482,8 @@ async def extract_video_frames(
     上传视频并提取多个帧
     
     Args:
-        file: 视频文件
+        file: 视频文件（可选，与filename二选一）
+        filename: 已上传的文件名（可选，与file二选一）
         frame_interval: 帧提取间隔（秒），默认1.0
         max_frames: 最大帧数，默认20
         specific_times: 特定时间点（秒），逗号分隔，如 "1,3,5"
@@ -435,28 +492,54 @@ async def extract_video_frames(
         包含多个帧图片信息的JSON响应
     """
     try:
-        log_info(f"提取多个视频帧请求: {file.filename}, 间隔: {frame_interval}s, 最大帧数: {max_frames}")
+        # 参数验证
+        if file and filename:
+            raise HTTPException(status_code=400, detail="不能同时提供file和filename参数")
+        if not file and not filename:
+            raise HTTPException(status_code=400, detail="必须提供file或filename参数")
         
-        # 验证文件类型
-        if not FileUtils.is_video_file(Path(file.filename)):
-            raise HTTPException(
-                status_code=400,
-                detail=f"不支持的文件类型。支持的类型：{', '.join(settings.SUPPORTED_VIDEO_FORMATS)}"
-            )
-        
-        # 生成唯一文件名
-        unique_filename = FileUtils.generate_unique_filename(file.filename, "video")
-        video_path = settings.UPLOAD_DIR / unique_filename
-        
-        # 保存上传的文件
-        if not FileUtils.save_uploaded_file(file, video_path):
-            raise HTTPException(status_code=500, detail="文件保存失败")
-        
-        # 验证视频文件
-        is_valid, error_msg = FileUtils.validate_video_file(video_path)
-        if not is_valid:
-            video_path.unlink(missing_ok=True)  # 删除无效文件
-            raise HTTPException(status_code=400, detail=error_msg)
+        if file:
+            log_info(f"提取多个视频帧请求（新上传）: {file.filename}, 间隔: {frame_interval}s, 最大帧数: {max_frames}")
+            
+            # 详细的文件信息日志
+            log_debug(f"文件详情 - 文件名: {file.filename}, 内容类型: {file.content_type}, 文件大小: {file.size if hasattr(file, 'size') else '未知'}")
+            
+            # 检查文件扩展名（简单的扩展名检查，因为文件还没有保存）
+            file_ext = Path(file.filename).suffix.lower()
+            if file_ext not in settings.SUPPORTED_VIDEO_FORMATS:
+                log_error(f"文件扩展名不支持: {file.filename}, 扩展名: {file_ext}, 支持的格式: {settings.SUPPORTED_VIDEO_FORMATS}")
+                raise HTTPException(
+                    status_code=400,
+                    detail=f"不支持的文件类型。支持的类型：{', '.join(settings.SUPPORTED_VIDEO_FORMATS)}"
+                )
+            
+            # 生成唯一文件名
+            unique_filename = FileUtils.generate_unique_filename(file.filename, "video")
+            video_path = settings.UPLOAD_DIR / unique_filename
+            
+            # 保存上传的文件
+            if not FileUtils.save_uploaded_file(file, video_path):
+                raise HTTPException(status_code=500, detail="文件保存失败")
+            
+            # 验证视频文件
+            is_valid, error_msg = FileUtils.validate_video_file(video_path)
+            if not is_valid:
+                video_path.unlink(missing_ok=True)  # 删除无效文件
+                raise HTTPException(status_code=400, detail=error_msg)
+        else:
+            log_info(f"提取多个视频帧请求（已上传）: {filename}, 间隔: {frame_interval}s, 最大帧数: {max_frames}")
+            
+            # 使用已上传的文件
+            video_path = settings.UPLOAD_DIR / filename
+            if not video_path.exists():
+                raise HTTPException(status_code=404, detail=f"文件不存在: {filename}")
+            
+            unique_filename = filename
+            
+            # 验证视频文件
+            is_valid, error_msg = FileUtils.validate_video_file(video_path)
+            if not is_valid:
+                raise HTTPException(status_code=400, detail=error_msg)
         
         # 获取视频信息
         video_info = FFmpegWrapper.get_video_info(video_path)
@@ -560,8 +643,9 @@ async def extract_video_frames(
         
         return JSONResponse(content=response_data)
         
-    except HTTPException:
+    except HTTPException as he:
+        log_error(f"提取多个视频帧HTTP异常: {he.detail}")
         raise
     except Exception as e:
-        log_error(f"提取多个视频帧失败: {str(e)}")
+        log_error(f"提取多个视频帧失败: {str(e)}", exc_info=True)
         raise HTTPException(status_code=500, detail=f"提取多个视频帧失败: {str(e)}")

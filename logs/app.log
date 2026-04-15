@@ -329,3 +329,286 @@
 2026-04-15 15:22:55 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
 2026-04-15 15:22:55 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
 2026-04-15 15:22:55 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-15 15:23:27 | INFO     | app.core.logger:log_info:66 | 提取多个视频帧请求: frontend_test_video.mp4, 间隔: 1.0s, 最大帧数: 20
+2026-04-15 15:23:27 | INFO     | app.core.logger:log_info:66 | Saved uploaded file to data/uploads/frontend_test_video_20260415_152327_d5c0bad5_video.mp4
+2026-04-15 15:23:27 | INFO     | app.core.logger:log_info:66 | Successfully extracted 5 frames from frontend_test_video_20260415_152327_d5c0bad5_video.mp4
+2026-04-15 15:23:27 | INFO     | app.core.logger:log_info:66 | 成功提取5个视频帧从: frontend_test_video_20260415_152327_d5c0bad5_video.mp4
+2026-04-15 15:23:28 | INFO     | app.core.logger:log_info:66 | 提取多个视频帧请求: frontend_test_video.mp4, 间隔: 1.0s, 最大帧数: 20
+2026-04-15 15:23:28 | INFO     | app.core.logger:log_info:66 | Saved uploaded file to data/uploads/frontend_test_video_20260415_152328_045e7efe_video.mp4
+2026-04-15 15:23:28 | INFO     | app.core.logger:log_info:66 | Successfully extracted 5 frames from frontend_test_video_20260415_152328_045e7efe_video.mp4
+2026-04-15 15:23:28 | INFO     | app.core.logger:log_info:66 | 成功提取5个视频帧从: frontend_test_video_20260415_152328_045e7efe_video.mp4
+2026-04-15 15:23:54 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-15 15:23:54 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-15 15:23:54 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-15 15:23:54 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-15 15:23:56 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-15 15:23:56 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-15 15:23:56 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-15 15:23:56 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-15 15:23:56 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-15 15:23:56 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-15 15:23:56 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-15 15:28:07 | INFO     | app.core.logger:log_info:66 | 提取多个视频帧请求: 背景视频2.mp4, 间隔: 1.0s, 最大帧数: 20
+2026-04-15 15:28:15 | INFO     | app.core.logger:log_info:66 | 提取多个视频帧请求: 背景视频2.mp4, 间隔: 1.0s, 最大帧数: 20
+2026-04-15 15:33:59 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-15 15:33:59 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-15 15:33:59 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-15 15:33:59 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-15 15:33:59 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-15 15:33:59 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-15 15:33:59 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-15 15:34:18 | INFO     | app.core.logger:log_info:66 | 提取多个视频帧请求: 背景视频3.mp4, 间隔: 1.0s, 最大帧数: 20
+2026-04-15 15:50:16 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-15 15:50:16 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-15 15:50:16 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-15 15:50:16 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-15 15:50:53 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-15 15:50:53 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-15 15:50:53 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-15 15:50:53 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-15 15:50:53 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-15 15:50:53 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-15 15:50:53 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-15 15:51:07 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-15 15:51:07 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-15 15:51:07 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-15 15:51:07 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-15 15:51:08 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-15 15:51:08 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-15 15:51:08 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-15 15:51:08 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-15 15:51:08 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-15 15:51:08 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-15 15:51:08 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-15 15:51:56 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-15 15:51:56 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-15 15:51:56 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-15 15:51:56 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-15 15:51:57 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-15 15:51:57 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-15 15:51:57 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-15 15:51:57 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-15 15:51:57 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-15 15:51:57 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-15 15:51:57 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-15 15:52:23 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-15 15:52:23 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-15 15:52:23 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-15 15:52:23 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-15 15:52:24 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-15 15:52:24 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-15 15:52:24 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-15 15:52:24 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-15 15:52:24 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-15 15:52:24 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-15 15:52:24 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-15 15:53:08 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-15 15:53:08 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-15 15:53:08 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-15 15:53:08 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-15 15:53:10 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-15 15:53:10 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-15 15:53:10 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-15 15:53:10 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-15 15:53:10 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-15 15:53:10 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-15 15:53:10 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-15 15:53:35 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-15 15:53:35 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-15 15:53:35 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-15 15:53:35 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-15 15:53:36 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-15 15:53:36 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-15 15:53:36 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-15 15:53:36 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-15 15:53:36 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-15 15:53:36 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-15 15:53:36 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-15 15:59:30 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-15 15:59:30 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-15 15:59:30 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-15 15:59:30 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-15 15:59:35 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-15 15:59:35 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-15 15:59:35 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-15 15:59:35 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-15 15:59:35 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-15 15:59:35 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-15 15:59:35 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-15 16:00:13 | INFO     | app.core.logger:log_info:66 | 提取多个视频帧请求（新上传）: 背景视频1.mp4, 间隔: 1.0s, 最大帧数: 20
+2026-04-15 16:04:01 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-15 16:04:01 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-15 16:04:01 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-15 16:04:01 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-15 16:04:03 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-15 16:04:03 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-15 16:04:03 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-15 16:04:03 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-15 16:04:03 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-15 16:04:03 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-15 16:04:03 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-15 16:04:11 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-15 16:04:11 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-15 16:04:11 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-15 16:04:11 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-15 16:04:13 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-15 16:04:13 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-15 16:04:13 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-15 16:04:13 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-15 16:04:13 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-15 16:04:13 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-15 16:04:13 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-15 16:05:09 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-15 16:05:09 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-15 16:05:09 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-15 16:05:09 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-15 16:05:11 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-15 16:05:11 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-15 16:05:11 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-15 16:05:11 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-15 16:05:11 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-15 16:05:11 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-15 16:05:11 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-15 16:06:21 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-15 16:06:21 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-15 16:06:21 | ERROR    | app.core.logger:log_error:76 | Failed to delete data/frames/test_sample_20260415_150608_6a03a856_video/frame_0000_0.0s.jpg: name 'log_debug' is not defined
+2026-04-15 16:06:21 | ERROR    | app.core.logger:log_error:76 | Failed to delete data/frames/test_sample_20260415_150608_6a03a856_video/frame_0002_2.0s.jpg: name 'log_debug' is not defined
+2026-04-15 16:06:21 | ERROR    | app.core.logger:log_error:76 | Failed to delete data/frames/test_sample_20260415_150608_6a03a856_video/frame_0001_1.0s.jpg: name 'log_debug' is not defined
+2026-04-15 16:06:21 | ERROR    | app.core.logger:log_error:76 | Failed to delete data/frames/test_sample_20260415_150609_62f444ea_video/frame_0000_0.0s.jpg: name 'log_debug' is not defined
+2026-04-15 16:06:21 | ERROR    | app.core.logger:log_error:76 | Failed to delete data/frames/test_sample_20260415_150609_62f444ea_video/frame_0002_2.0s.jpg: name 'log_debug' is not defined
+2026-04-15 16:06:21 | ERROR    | app.core.logger:log_error:76 | Failed to delete data/frames/test_sample_20260415_150609_62f444ea_video/frame_0001_1.0s.jpg: name 'log_debug' is not defined
+2026-04-15 16:06:21 | INFO     | app.core.logger:log_info:66 | Cleaned up 6 old files from data/frames
+2026-04-15 16:06:21 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-15 16:06:22 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-15 16:06:22 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-15 16:06:22 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-15 16:06:22 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-15 16:06:22 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-15 16:06:22 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-15 16:06:22 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-15 16:06:40 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-15 16:06:40 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-15 16:06:42 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-15 16:06:42 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-15 16:06:42 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-15 16:06:42 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-15 16:06:42 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-15 16:06:42 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-15 16:06:42 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-15 16:07:16 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-15 16:07:16 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-15 16:07:17 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-15 16:07:17 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-15 16:07:17 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-15 16:07:17 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-15 16:07:17 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-15 16:07:17 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-15 16:07:17 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-15 16:07:52 | INFO     | app.core.logger:log_info:66 | 提取多个视频帧请求（新上传）: test_video.mp4, 间隔: 1.0s, 最大帧数: 20
+2026-04-15 16:07:52 | INFO     | app.core.logger:log_info:66 | Saved uploaded file to data/uploads/test_video_20260415_160752_6110d2ac_video.mp4
+2026-04-15 16:07:52 | ERROR    | app.core.logger:log_error:76 | Failed to get video info for data/uploads/test_video_20260415_160752_6110d2ac_video.mp4: ffprobe error (see stderr output for detail)
+2026-04-15 16:07:52 | ERROR    | app.core.logger:log_error:76 | 提取多个视频帧失败: ffprobe error (see stderr output for detail)
+2026-04-15 16:07:52 | ERROR    | app.core.logger:log_error:76 | Failed to list uploaded files: 'data/uploads/test_video_20260415_160752_6110d2ac_video.mp4' is not in the subpath of '/Users/fanqie/PycharmProjects/PythonProject/ai-video-parser'
+2026-04-15 16:08:05 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-15 16:08:05 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-15 16:08:07 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-15 16:08:07 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-15 16:08:07 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-15 16:08:07 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-15 16:08:07 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-15 16:08:07 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-15 16:08:07 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-15 16:08:34 | INFO     | app.core.logger:log_info:66 | 提取多个视频帧请求（新上传）: 背景视频2.mp4, 间隔: 1.0s, 最大帧数: 20
+2026-04-15 16:08:34 | ERROR    | app.core.logger:log_error:76 | 文件类型验证失败: 背景视频2.mp4, 支持的格式: ['.mp4', '.avi', '.mov', '.mkv', '.flv', '.wmv', '.webm']
+2026-04-15 16:08:34 | ERROR    | app.core.logger:log_error:76 | 提取多个视频帧HTTP异常: 不支持的文件类型。支持的类型：.mp4, .avi, .mov, .mkv, .flv, .wmv, .webm
+2026-04-15 16:08:58 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-15 16:08:58 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-15 16:09:00 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-15 16:09:00 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-15 16:09:00 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-15 16:09:00 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-15 16:09:00 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-15 16:09:00 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-15 16:09:00 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-15 16:09:16 | INFO     | app.core.logger:log_info:66 | 提取多个视频帧请求（新上传）: test_video_20260415_160752_6110d2ac_video.mp4, 间隔: 1.0s, 最大帧数: 20
+2026-04-15 16:09:16 | ERROR    | app.core.logger:log_error:76 | 文件类型验证失败: test_video_20260415_160752_6110d2ac_video.mp4, 支持的格式: ['.mp4', '.avi', '.mov', '.mkv', '.flv', '.wmv', '.webm']
+2026-04-15 16:09:16 | ERROR    | app.core.logger:log_error:76 | 提取多个视频帧HTTP异常: 不支持的文件类型。支持的类型：.mp4, .avi, .mov, .mkv, .flv, .wmv, .webm
+2026-04-15 16:10:41 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-15 16:10:41 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-15 16:10:42 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-15 16:10:42 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-15 16:10:42 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-15 16:10:42 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-15 16:10:42 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-15 16:10:42 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-15 16:10:42 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-15 16:11:13 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-15 16:11:13 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-15 16:11:14 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-15 16:11:14 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-15 16:11:14 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-15 16:11:14 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-15 16:11:14 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-15 16:11:14 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-15 16:11:14 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-15 16:13:08 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-15 16:13:08 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-15 16:13:09 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-15 16:13:09 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-15 16:13:09 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-15 16:13:09 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-15 16:13:09 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-15 16:13:09 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-15 16:13:09 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-15 16:13:57 | INFO     | app.core.logger:log_info:66 | 提取多个视频帧请求（新上传）: test_video_20260415_160752_6110d2ac_video.mp4, 间隔: 1.0s, 最大帧数: 20
+2026-04-15 16:13:57 | ERROR    | app.core.logger:log_error:76 | 文件类型验证失败: test_video_20260415_160752_6110d2ac_video.mp4, 支持的格式: ['.mp4', '.avi', '.mov', '.mkv', '.flv', '.wmv', '.webm']
+2026-04-15 16:13:57 | ERROR    | app.core.logger:log_error:76 | 提取多个视频帧HTTP异常: 不支持的文件类型。支持的类型：.mp4, .avi, .mov, .mkv, .flv, .wmv, .webm
+2026-04-15 16:16:17 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-15 16:16:17 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-15 16:16:19 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-15 16:16:19 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-15 16:16:19 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-15 16:16:19 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-15 16:16:19 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-15 16:16:19 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-15 16:16:19 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-15 16:16:25 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-15 16:16:25 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-15 16:16:26 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-15 16:16:26 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-15 16:16:26 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-15 16:16:26 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-15 16:16:26 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-15 16:16:26 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-15 16:16:26 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-15 16:16:55 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-15 16:16:55 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-15 16:16:57 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-15 16:16:57 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-15 16:16:57 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-15 16:16:57 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-15 16:16:57 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-15 16:16:57 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-15 16:16:57 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-15 16:20:01 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-15 16:20:01 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-15 16:20:02 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-15 16:20:02 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-15 16:20:02 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-15 16:20:02 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-15 16:20:02 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-15 16:20:02 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-15 16:20:02 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-15 16:20:18 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-15 16:20:18 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-15 16:32:42 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-15 16:32:42 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-15 16:32:42 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-15 16:32:42 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-15 16:32:42 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-15 16:32:42 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-15 16:32:42 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-15 16:40:08 | INFO     | app.core.logger:log_info:66 | 提取多个视频帧请求（新上传）: 背景视频3.mp4, 间隔: 1.0s, 最大帧数: 20
+2026-04-15 16:40:08 | INFO     | app.core.logger:log_info:66 | Saved uploaded file to data/uploads/背景视频3_20260415_164008_d44dab15_video.mp4
+2026-04-15 16:40:09 | INFO     | app.core.logger:log_info:66 | Successfully extracted 5 frames from 背景视频3_20260415_164008_d44dab15_video.mp4
+2026-04-15 16:40:09 | INFO     | app.core.logger:log_info:66 | 成功提取5个视频帧从: 背景视频3_20260415_164008_d44dab15_video.mp4

@@ -34,7 +34,7 @@ class Settings(BaseSettings):
     ]
     
     # 日志配置
-    LOG_LEVEL: str = "INFO"
+    LOG_LEVEL: str = "DEBUG"
     LOG_FILE: Optional[Path] = BASE_DIR / "logs" / "app.log"
     
     # 临时文件清理时间（小时）

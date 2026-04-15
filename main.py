@@ -62,9 +62,9 @@ async def shutdown_event():
     """应用关闭事件"""
     log_info("AI Video Parser 关闭中...")
     
-    # 清理临时文件
-    FileUtils.cleanup_old_files(settings.UPLOAD_DIR, hours=1)  # 清理1小时前的文件
-    FileUtils.cleanup_old_files(settings.FRAME_DIR, hours=1)
+    # 临时禁用文件清理以进行调试
+    # FileUtils.cleanup_old_files(settings.UPLOAD_DIR, hours=1)  # 清理1小时前的文件
+    # FileUtils.cleanup_old_files(settings.FRAME_DIR, hours=1)
     
     log_info("AI Video Parser 已关闭")
 
