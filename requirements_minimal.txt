@@ -1,0 +1,36 @@
+# AI Video Parser - 最小依赖（仅视频帧截取功能）
+# 这些版本经过测试，兼容Python 3.8-3.12
+
+# ===== 核心必需包 =====
+# Web框架
+fastapi==0.104.1
+uvicorn==0.24.0
+
+# 数据验证
+pydantic==2.5.0
+python-multipart==0.0.6
+
+# 图像处理
+Pillow==10.1.0  # PIL库，图像处理
+opencv-python==4.8.1.78  # OpenCV，视频处理
+
+# 科学计算
+numpy==1.26.0  # 兼容Python 3.12
+
+# 工具类
+python-dotenv==1.0.0  # 环境变量
+loguru==0.7.2  # 日志
+ffmpeg-python==0.2.0  # FFmpeg封装
+
+# ===== 可选包（完整分析功能需要） =====
+# pydantic-settings==2.1.0  # 高级配置（可选）
+# scikit-learn==1.3.2  # 机器学习聚类（可选）
+# scikit-image==0.22.0  # 图像分析（可选）
+# openai==1.3.0  # AI分析（可选）
+
+# ===== 运行时依赖（pip会自动安装） =====
+# anyio==3.7.1
+# httpx==0.25.1
+# typing-extensions==4.8.0
+# click==8.1.7
+# h11==0.14.0

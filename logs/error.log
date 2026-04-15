@@ -1,0 +1,2 @@
+2026-04-15 15:06:09 | ERROR    | app.core.logger:log_error:76 | 提取多个视频帧失败: 'data/frames/test_sample_20260415_150608_6a03a856_video/frame_0000_0.0s.jpg' is not in the subpath of '/Users/fanqie/PycharmProjects/PythonProject/ai-video-parser'
+2026-04-15 15:06:09 | ERROR    | app.core.logger:log_error:76 | 提取多个视频帧失败: 'data/frames/test_sample_20260415_150609_62f444ea_video/frame_0000_0.0s.jpg' is not in the subpath of '/Users/fanqie/PycharmProjects/PythonProject/ai-video-parser'
