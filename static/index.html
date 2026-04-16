@@ -6,12 +6,7 @@
     <title>AI Video Parser - 智能视频解析器</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
+        * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
@@ -19,19 +14,13 @@
             padding: 20px;
             color: #333;
         }
-
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-
+        .container { max-width: 1200px; margin: 0 auto; }
         .header {
             text-align: center;
             margin-bottom: 40px;
             color: white;
             text-shadow: 0 2px 4px rgba(0,0,0,0.2);
         }
-
         .header h1 {
             font-size: 2.8rem;
             margin-bottom: 10px;
@@ -40,25 +29,16 @@
             justify-content: center;
             gap: 15px;
         }
-
-        .header p {
-            font-size: 1.2rem;
-            opacity: 0.9;
-        }
-
+        .header p { font-size: 1.2rem; opacity: 0.9; }
         .main-content {
             display: grid;
             grid-template-columns: 1fr 1fr;
             gap: 30px;
             margin-bottom: 40px;
         }
-
         @media (max-width: 768px) {
-            .main-content {
-                grid-template-columns: 1fr;
-            }
+            .main-content { grid-template-columns: 1fr; }
         }
-
         .card {
             background: white;
             border-radius: 20px;
@@ -66,12 +46,10 @@
             box-shadow: 0 20px 40px rgba(0,0,0,0.1);
             transition: transform 0.3s ease, box-shadow 0.3s ease;
         }
-
         .card:hover {
             transform: translateY(-5px);
             box-shadow: 0 25px 50px rgba(0,0,0,0.15);
         }
-
         .card h2 {
             color: #667eea;
             margin-bottom: 20px;
@@ -80,179 +58,117 @@
             align-items: center;
             gap: 10px;
         }
-
         .upload-area {
             border: 3px dashed #667eea;
             border-radius: 15px;
-            padding: 40px 20px;
+            padding: 40px;
             text-align: center;
             cursor: pointer;
             transition: all 0.3s ease;
-            margin-bottom: 20px;
-        }
-
-        .upload-area:hover {
             background: #f8f9ff;
+        }
+        .upload-area:hover {
             border-color: #764ba2;
+            background: #f0f2ff;
         }
-
-        .upload-area i {
-            font-size: 4rem;
-            color: #667eea;
-            margin-bottom: 15px;
-        }
-
-        .upload-area p {
-            color: #666;
-            margin-bottom: 10px;
-        }
-
-        .upload-area .file-info {
-            font-size: 0.9rem;
-            color: #888;
-        }
-
-        .form-group {
-            margin-bottom: 20px;
-        }
-
+        .upload-area i { font-size: 3rem; color: #667eea; margin-bottom: 15px; }
+        .upload-area p { margin: 5px 0; color: #666; }
+        .file-info { font-size: 0.9rem; color: #888; }
+        .form-group { margin-bottom: 20px; }
         .form-group label {
             display: block;
             margin-bottom: 8px;
             font-weight: 600;
             color: #555;
         }
-
         .form-control {
             width: 100%;
-            padding: 12px 15px;
+            padding: 12px;
             border: 2px solid #e0e0e0;
             border-radius: 10px;
             font-size: 1rem;
             transition: border-color 0.3s ease;
         }
-
         .form-control:focus {
             outline: none;
             border-color: #667eea;
         }
-
         .btn {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
+            width: 100%;
+            padding: 15px;
             border: none;
-            padding: 15px 30px;
-            border-radius: 10px;
+            border-radius: 12px;
             font-size: 1.1rem;
             font-weight: 600;
             cursor: pointer;
             transition: all 0.3s ease;
-            display: inline-flex;
+            display: flex;
             align-items: center;
-            gap: 10px;
-            width: 100%;
             justify-content: center;
+            gap: 10px;
         }
-
-        .btn:hover {
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+        .btn-primary:hover:not(:disabled) {
             transform: translateY(-2px);
-            box-shadow: 0 10px 20px rgba(102, 126, 234, 0.3);
+            box-shadow: 0 10px 20px rgba(102, 126, 234, 0.4);
         }
-
+        .btn-success {
+            background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+            color: white;
+        }
+        .btn-success:hover:not(:disabled) {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(17, 153, 142, 0.4);
+        }
         .btn:disabled {
             opacity: 0.6;
             cursor: not-allowed;
-            transform: none;
         }
-
-        .btn i {
-            font-size: 1.2rem;
-        }
-
-        .preview-section {
-            grid-column: 1 / -1;
-        }
-
         .preview-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
             gap: 20px;
-            margin-top: 20px;
         }
-
         .frame-card {
-            background: #f8f9ff;
-            border-radius: 15px;
+            border-radius: 12px;
             overflow: hidden;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
             transition: transform 0.3s ease;
+            background: white;
         }
-
-        .frame-card:hover {
-            transform: translateY(-5px);
-        }
-
+        .frame-card:hover { transform: scale(1.05); }
         .frame-card img {
             width: 100%;
-            height: 180px;
+            height: 150px;
             object-fit: cover;
-            display: block;
         }
-
-        .frame-info {
-            padding: 15px;
-        }
-
-        .frame-info h4 {
-            color: #667eea;
-            margin-bottom: 5px;
-            font-size: 1.1rem;
-        }
-
-        .frame-info p {
-            color: #666;
-            font-size: 0.9rem;
-        }
-
-        .loading {
-            text-align: center;
-            padding: 40px;
-        }
-
+        .frame-info { padding: 12px; }
+        .frame-info h4 { color: #667eea; margin-bottom: 5px; font-size: 1rem; }
+        .frame-info p { color: #666; font-size: 0.85rem; margin: 2px 0; }
+        .loading { text-align: center; padding: 40px; }
         .loading-spinner {
-            width: 50px;
-            height: 50px;
+            width: 50px; height: 50px;
             border: 5px solid #f3f3f3;
             border-top: 5px solid #667eea;
             border-radius: 50%;
             animation: spin 1s linear infinite;
             margin: 0 auto 20px;
         }
-
         @keyframes spin {
             0% { transform: rotate(0deg); }
             100% { transform: rotate(360deg); }
         }
-
         .alert {
             padding: 15px;
             border-radius: 10px;
             margin-bottom: 20px;
             display: none;
         }
-
-        .alert-success {
-            background: #d4edda;
-            color: #155724;
-            border: 1px solid #c3e6cb;
-        }
-
-        .alert-error {
-            background: #f8d7da;
-            color: #721c24;
-            border: 1px solid #f5c6cb;
-        }
-
+        .alert-success { background: #d4edda; color: #155724; border: 1px solid #c3e6cb; }
+        .alert-error { background: #f8d7da; color: #721c24; border: 1px solid #f5c6cb; }
         .progress-bar {
             height: 8px;
             background: #e0e0e0;
@@ -261,25 +177,18 @@
             margin-top: 10px;
             display: none;
         }
-
         .progress-fill {
             height: 100%;
             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
             width: 0%;
             transition: width 0.3s ease;
         }
-
-        .video-preview {
-            margin-top: 20px;
-            text-align: center;
-        }
-
+        .video-preview { margin-top: 20px; text-align: center; }
         .video-preview video {
             max-width: 100%;
             border-radius: 10px;
             box-shadow: 0 10px 20px rgba(0,0,0,0.1);
         }
-
         .footer {
             text-align: center;
             color: white;
@@ -287,131 +196,234 @@
             margin-top: 40px;
             font-size: 0.9rem;
         }
-
-        .time-slots {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
-            gap: 10px;
-            margin-top: 10px;
-        }
-
-        .time-slot {
-            background: #f0f2ff;
-            border: 2px solid #667eea;
-            border-radius: 8px;
-            padding: 8px;
-            text-align: center;
-            cursor: pointer;
+        /* 镜头文案样式 */
+        .shot-card {
+            background: #f8f9ff;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-left: 4px solid #667eea;
             transition: all 0.3s ease;
         }
-
-        .time-slot:hover {
+        .shot-card:hover {
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.2);
+        }
+        .shot-card .shot-header {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 12px;
+        }
+        .shot-card .shot-number {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            width: 36px; height: 36px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 1rem;
+            flex-shrink: 0;
+        }
+        .shot-card .shot-title {
+            font-weight: 600;
+            color: #333;
+            font-size: 1.05rem;
+        }
+        .shot-card .shot-field {
+            margin-bottom: 8px;
+            line-height: 1.6;
+        }
+        .shot-card .shot-field .field-label {
+            display: inline-block;
             background: #667eea;
             color: white;
+            padding: 2px 10px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            margin-right: 8px;
+            font-weight: 500;
         }
-
-        .time-slot.active {
-            background: #667eea;
+        .shot-card .shot-field .field-label.camera { background: #11998e; }
+        .shot-card .shot-field .field-label.transition { background: #e67e22; }
+        .shot-card .shot-field .field-label.narration { background: #9b59b6; }
+        .shot-card .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-top: 8px;
+        }
+        .shot-card .tag {
+            background: #e8eaff;
+            color: #667eea;
+            padding: 3px 10px;
+            border-radius: 12px;
+            font-size: 0.8rem;
+        }
+        .overview-box {
+            background: linear-gradient(135deg, rgba(102,126,234,0.06), rgba(118,75,162,0.06));
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 20px;
+            border: 1px solid rgba(102,126,234,0.2);
+        }
+        .overview-box h3 { color: #667eea; margin-bottom: 10px; }
+        .full-copy-box {
+            background: #1a1a2e;
+            color: #e0e0e0;
+            border-radius: 12px;
+            padding: 25px;
+            margin-top: 20px;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9rem;
+            line-height: 1.8;
+            white-space: pre-wrap;
+            max-height: 500px;
+            overflow-y: auto;
+        }
+        .tab-buttons {
+            display: flex;
+            gap: 0;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            overflow: hidden;
+            border: 2px solid #667eea;
+        }
+        .tab-btn {
+            flex: 1;
+            padding: 12px;
+            border: none;
+            background: white;
+            color: #667eea;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 0.95rem;
+        }
+        .tab-btn.active {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
             color: white;
-            transform: scale(1.05);
         }
+        .tab-content { display: none; }
+        .tab-content.active { display: block; }
     </style>
 </head>
 <body>
     <div class="container">
         <header class="header">
-            <h1>
-                <i class="fas fa-video"></i>
-                AI Video Parser
-            </h1>
-            <p>智能视频解析器 - 上传视频，自动提取关键帧并分析内容</p>
+            <h1><i class="fas fa-video"></i> AI Video Parser</h1>
+            <p>智能视频解析器 - 上传视频，自动提取关键帧，AI分析生成镜头文案</p>
         </header>
 
         <div class="alert alert-success" id="successAlert"></div>
         <div class="alert alert-error" id="errorAlert"></div>
 
         <div class="main-content">
+            <!-- 左侧：上传视频 -->
             <div class="card">
                 <h2><i class="fas fa-upload"></i> 上传视频</h2>
-                
                 <div class="upload-area" id="uploadArea">
                     <i class="fas fa-cloud-upload-alt"></i>
                     <p>点击选择视频文件或拖放到这里</p>
                     <p class="file-info">支持 MP4, AVI, MOV, MKV, FLV, WMV, WEBM 格式</p>
                     <p class="file-info" id="selectedFile">未选择文件</p>
                 </div>
-
                 <input type="file" id="videoFile" accept="video/*" style="display: none;">
-
-                <div class="video-preview" id="videoPreview">
-                    <!-- 视频预览将在这里显示 -->
-                </div>
-
+                <div class="video-preview" id="videoPreview"></div>
                 <div class="progress-bar" id="progressBar">
                     <div class="progress-fill" id="progressFill"></div>
                 </div>
             </div>
 
+            <!-- 右侧：解析设置 -->
             <div class="card">
                 <h2><i class="fas fa-cog"></i> 解析设置</h2>
-                
                 <div class="form-group">
-                    <label for="frameInterval">
-                        <i class="fas fa-clock"></i> 帧提取间隔（秒）
-                    </label>
+                    <label for="frameInterval"><i class="fas fa-clock"></i> 帧提取间隔（秒）</label>
                     <input type="number" id="frameInterval" class="form-control" min="0.1" max="10" step="0.1" value="1">
                     <small style="color: #888; font-size: 0.9rem;">每隔多少秒提取一帧图片</small>
                 </div>
-
                 <div class="form-group">
-                    <label for="maxFrames">
-                        <i class="fas fa-image"></i> 最大帧数
-                    </label>
+                    <label for="maxFrames"><i class="fas fa-image"></i> 最大帧数</label>
                     <input type="number" id="maxFrames" class="form-control" min="1" max="200" value="20">
                     <small style="color: #888; font-size: 0.9rem;">最多提取多少帧图片</small>
                 </div>
-
-                <div class="form-group">
-                    <label>
-                        <i class="fas fa-cut"></i> 快速时间点（秒）
-                    </label>
-                    <div class="time-slots">
-                        <div class="time-slot" data-time="1">1秒</div>
-                        <div class="time-slot" data-time="3">3秒</div>
-                        <div class="time-slot" data-time="5">5秒</div>
-                        <div class="time-slot" data-time="10">10秒</div>
-                        <div class="time-slot" data-time="15">15秒</div>
-                        <div class="time-slot" data-time="30">30秒</div>
-                    </div>
-                </div>
-
-                <div class="form-group">
-                    <label for="customTime">
-                        <i class="fas fa-edit"></i> 自定义时间点（秒）
-                    </label>
-                    <input type="number" id="customTime" class="form-control" min="0" step="0.1" placeholder="输入具体秒数，如 2.5">
-                </div>
-
-                <button class="btn" id="parseBtn" disabled>
+                <button class="btn btn-primary" id="parseBtn" disabled>
                     <i class="fas fa-play"></i>
                     <span>开始解析视频</span>
                 </button>
+
+                <!-- AI分析控制区 -->
+                <div id="analyzeSection" style="display:none; margin-top: 25px; padding-top: 20px; border-top: 2px solid #eee;">
+                    <h3 style="color:#667eea; margin-bottom:15px;"><i class="fas fa-robot"></i> AI镜头文案生成</h3>
+                    <div class="form-group">
+                        <label for="copyStyle"><i class="fas fa-palette"></i> 文案风格</label>
+                        <select id="copyStyle" class="form-control">
+                            <option value="brief">简洁 - 关键信息概要</option>
+                            <option value="detailed" selected>详细 - 完整镜头描述</option>
+                            <option value="creative">创意 - 画面感文案</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="aiProvider"><i class="fas fa-brain"></i> AI引擎</label>
+                        <select id="aiProvider" class="form-control">
+                            <option value="">自动选择</option>
+                            <option value="openai">OpenAI (GPT-4 Vision)</option>
+                            <option value="baidu">百度AI</option>
+                            <option value="tencent">腾讯AI</option>
+                            <option value="local">本地分析 (无需API)</option>
+                        </select>
+                    </div>
+                    <button class="btn btn-success" id="analyzeBtn">
+                        <i class="fas fa-magic"></i>
+                        <span>生成镜头文案</span>
+                    </button>
+                </div>
             </div>
         </div>
 
+        <!-- 结果展示区 -->
         <div class="card preview-section">
-            <h2><i class="fas fa-images"></i> 提取的帧图片</h2>
-            
-            <div class="loading" id="loadingSection">
-                <div class="loading-spinner"></div>
-                <p>正在解析视频，请稍候...</p>
+            <div class="tab-buttons">
+                <button class="tab-btn active" data-tab="frames"><i class="fas fa-images"></i> 帧图片</button>
+                <button class="tab-btn" data-tab="shotcopy"><i class="fas fa-film"></i> 镜头文案</button>
             </div>
 
-            <div class="preview-grid" id="framesGrid">
-                <!-- 帧图片将在这里显示 -->
-                <div style="text-align: center; padding: 40px; color: #888;">
-                    <i class="fas fa-image" style="font-size: 3rem; margin-bottom: 15px;"></i>
-                    <p>上传视频并开始解析后，提取的帧图片将显示在这里</p>
+            <!-- 帧图片Tab -->
+            <div class="tab-content active" id="framesTab">
+                <div class="loading" id="loadingSection" style="display:none;">
+                    <div class="loading-spinner"></div>
+                    <p>正在解析视频，请稍候...</p>
+                </div>
+                <div class="preview-grid" id="framesGrid">
+                    <div style="text-align: center; padding: 40px; color: #888;">
+                        <i class="fas fa-image" style="font-size: 3rem; margin-bottom: 15px;"></i>
+                        <p>上传视频并开始解析后，提取的帧图片将显示在这里</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 镜头文案Tab -->
+            <div class="tab-content" id="shotcopyTab">
+                <div class="loading" id="analyzeLoading" style="display:none;">
+                    <div class="loading-spinner"></div>
+                    <p id="analyzeLoadingText">正在AI分析帧图片，生成镜头文案...</p>
+                </div>
+                <div id="shotCopyResult" style="display:none;">
+                    <div class="overview-box" id="overviewBox">
+                        <h3><i class="fas fa-info-circle"></i> 视频概述</h3>
+                        <p id="overviewText"></p>
+                    </div>
+                    <div id="shotCards"></div>
+                    <div style="margin-top: 20px;">
+                        <h3 style="color:#667eea; margin-bottom:10px;"><i class="fas fa-file-alt"></i> 完整文案</h3>
+                        <div class="full-copy-box" id="fullCopyBox"></div>
+                    </div>
+                </div>
+                <div id="shotCopyEmpty" style="text-align: center; padding: 40px; color: #888;">
+                    <i class="fas fa-film" style="font-size: 3rem; margin-bottom: 15px;"></i>
+                    <p>点击"生成镜头文案"按钮，AI将分析帧图片并生成镜头文案</p>
                 </div>
             </div>
         </div>
@@ -425,233 +437,265 @@
     <script>
         const API_BASE_URL = 'http://127.0.0.1:8999';
         let selectedVideoFile = null;
-        let currentTaskId = null;
-        let pollingInterval = null;
+        let currentFrameDir = null;
 
-        // 更新页面显示的API地址
         document.getElementById('apiUrl').textContent = API_BASE_URL;
 
-        // 上传区域点击事件
+        // Tab切换
+        document.querySelectorAll('.tab-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+                document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+                btn.classList.add('active');
+                document.getElementById(btn.dataset.tab + 'Tab').classList.add('active');
+            });
+        });
+
+        // 上传区域点击
         document.getElementById('uploadArea').addEventListener('click', () => {
             document.getElementById('videoFile').click();
         });
 
-        // 文件选择事件
+        // 文件选择
         document.getElementById('videoFile').addEventListener('change', (e) => {
-            const file = e.target.files[0];
-            if (file) {
-                handleVideoSelect(file);
-            }
+            if (e.target.files[0]) handleVideoSelect(e.target.files[0]);
         });
 
-        // 拖放功能
+        // 拖放
         const uploadArea = document.getElementById('uploadArea');
         uploadArea.addEventListener('dragover', (e) => {
             e.preventDefault();
             uploadArea.style.borderColor = '#764ba2';
             uploadArea.style.background = '#f8f9ff';
         });
-
         uploadArea.addEventListener('dragleave', (e) => {
             e.preventDefault();
             uploadArea.style.borderColor = '#667eea';
             uploadArea.style.background = 'white';
         });
-
         uploadArea.addEventListener('drop', (e) => {
             e.preventDefault();
             uploadArea.style.borderColor = '#667eea';
             uploadArea.style.background = 'white';
-            
             const file = e.dataTransfer.files[0];
-            if (file && file.type.startsWith('video/')) {
-                handleVideoSelect(file);
-            } else {
-                showError('请选择视频文件');
-            }
+            if (file && file.type.startsWith('video/')) handleVideoSelect(file);
+            else showError('请选择视频文件');
         });
 
         // 处理视频选择
         function handleVideoSelect(file) {
-            // 检查文件格式
             const validExtensions = ['.mp4', '.avi', '.mov', '.mkv', '.flv', '.wmv', '.webm'];
-            const fileExtension = '.' + file.name.split('.').pop().toLowerCase();
-            
-            if (!validExtensions.includes(fileExtension)) {
-                showError('不支持的文件格式，请选择视频文件');
+            const ext = '.' + file.name.split('.').pop().toLowerCase();
+            if (!validExtensions.includes(ext)) {
+                showError('不支持的文件格式');
                 return;
             }
-
             selectedVideoFile = file;
-            document.getElementById('selectedFile').textContent = `已选择: ${file.name} (${formatFileSize(file.size)})`;
+            document.getElementById('selectedFile').textContent = '已选择: ' + file.name + ' (' + formatFileSize(file.size) + ')';
             document.getElementById('parseBtn').disabled = false;
-
-            // 显示视频预览
             const videoPreview = document.getElementById('videoPreview');
-            const videoUrl = URL.createObjectURL(file);
-            videoPreview.innerHTML = `
-                <video controls>
-                    <source src="${videoUrl}" type="${file.type}">
-                    您的浏览器不支持视频播放
-                </video>
-            `;
-            
-            showSuccess(`已选择视频: ${file.name}`);
+            videoPreview.innerHTML = '<video controls><source src="' + URL.createObjectURL(file) + '" type="' + file.type + '"></video>';
+            showSuccess('已选择视频: ' + file.name);
         }
 
-        // 时间点选择
-        document.querySelectorAll('.time-slot').forEach(slot => {
-            slot.addEventListener('click', () => {
-                document.querySelectorAll('.time-slot').forEach(s => s.classList.remove('active'));
-                slot.classList.add('active');
-                document.getElementById('customTime').value = slot.dataset.time;
-            });
-        });
-
-        // 自定义时间点输入
-        document.getElementById('customTime').addEventListener('input', () => {
-            document.querySelectorAll('.time-slot').forEach(s => s.classList.remove('active'));
-        });
-
-        // 解析按钮点击事件
+        // 解析视频
         document.getElementById('parseBtn').addEventListener('click', async () => {
-            if (!selectedVideoFile) {
-                showError('请先选择视频文件');
-                return;
-            }
+            if (!selectedVideoFile) { showError('请先选择视频文件'); return; }
 
             const frameInterval = parseFloat(document.getElementById('frameInterval').value) || 1;
             const maxFrames = parseInt(document.getElementById('maxFrames').value) || 20;
-            const customTime = document.getElementById('customTime').value;
 
-            // 显示加载状态
             showLoading(true);
             document.getElementById('parseBtn').disabled = true;
             document.getElementById('progressBar').style.display = 'block';
 
             try {
-                // 上传视频并提取帧
                 const formData = new FormData();
                 formData.append('file', selectedVideoFile);
                 formData.append('frame_interval', frameInterval.toString());
                 formData.append('max_frames', maxFrames.toString());
-                
-                if (customTime) {
-                    formData.append('specific_times', customTime);
-                }
 
-                // 显示上传进度
-                const progressFill = document.getElementById('progressFill');
-                progressFill.style.width = '30%';
+                document.getElementById('progressFill').style.width = '30%';
 
-                const uploadResponse = await fetch(`${API_BASE_URL}/api/video/extract-frames`, {
+                const response = await fetch(API_BASE_URL + '/api/video/extract-frames', {
                     method: 'POST',
                     body: formData
                 });
 
-                progressFill.style.width = '60%';
+                document.getElementById('progressFill').style.width = '60%';
                 showSuccess('视频上传成功，开始提取帧...');
 
-                // 处理响应
-                await handleExtractFramesResponse(uploadResponse);
+                if (!response.ok) throw new Error('提取帧失败: ' + response.status);
 
+                const result = await response.json();
+                if (!result.success) throw new Error(result.message || '提取帧失败');
+
+                // 保存帧目录
+                if (result.frames && result.frames.length > 0) {
+                    const firstFramePath = result.frames[0].path || result.frames[0].url || '';
+                    if (firstFramePath) {
+                        const parts = firstFramePath.split('/');
+                        if (parts.length > 1) {
+                            currentFrameDir = parts.slice(0, -1).join('/');
+                        }
+                    }
+                }
+
+                displayFrames(result);
+                document.getElementById('progressFill').style.width = '100%';
+
+                // 显示AI分析区域
+                document.getElementById('analyzeSection').style.display = 'block';
+
+                setTimeout(() => {
+                    document.getElementById('progressBar').style.display = 'none';
+                    document.getElementById('progressFill').style.width = '0%';
+                }, 1000);
+
+                showSuccess('视频解析完成！提取了 ' + result.total_frames + ' 帧');
             } catch (error) {
-                showError(`解析失败: ${error.message}`);
+                showError('解析失败: ' + error.message);
+            } finally {
                 showLoading(false);
                 document.getElementById('parseBtn').disabled = false;
-                document.getElementById('progressBar').style.display = 'none';
             }
         });
 
-        // 处理提取帧的响应
-        async function handleExtractFramesResponse(response) {
-            if (!response.ok) {
-                throw new Error(`提取帧失败: ${response.status} - ${response.statusText}`);
-            }
-
-            const result = await response.json();
-            
-            if (!result.success) {
-                throw new Error(result.message || '提取帧失败');
-            }
-            
-            // 显示结果
-            displayFrames(result);
-            document.getElementById('progressFill').style.width = '100%';
-            
-            setTimeout(() => {
-                document.getElementById('progressBar').style.display = 'none';
-                document.getElementById('progressFill').style.width = '0%';
-            }, 1000);
-
-            showSuccess('视频解析完成！');
-            showLoading(false);
-            document.getElementById('parseBtn').disabled = false;
-        }
-
-        // 显示帧图片
-        function displayFrames(result) {
-            const framesGrid = document.getElementById('framesGrid');
-            
-            if (!result.frames || result.frames.length === 0) {
-                framesGrid.innerHTML = `
-                    <div style="text-align: center; padding: 40px; color: #888;">
-                        <i class="fas fa-exclamation-triangle" style="font-size: 3rem; margin-bottom: 15px;"></i>
-                        <p>未提取到帧图片</p>
-                    </div>
-                `;
+        // AI分析生成镜头文案
+        document.getElementById('analyzeBtn').addEventListener('click', async () => {
+            if (!currentFrameDir) {
+                showError('请先解析视频提取帧图片');
                 return;
             }
 
-            let framesHTML = '';
-            
-            result.frames.forEach((frame, index) => {
-                const frameUrl = frame.url ? `${API_BASE_URL}${frame.url}` : `${API_BASE_URL}/frames/${frame.filename}`;
-                const time = frame.timestamp || `第${frame.index + 1}帧`;
-                
-                framesHTML += `
-                    <div class="frame-card">
-                        <img src="${frameUrl}" alt="帧 ${index + 1}" loading="lazy">
-                        <div class="frame-info">
-                            <h4>帧 ${index + 1}</h4>
-                            <p><i class="fas fa-clock"></i> 时间: ${time}秒</p>
-                            <p><i class="fas fa-hashtag"></i> 索引: ${frame.index}</p>
-                            <p><i class="fas fa-file-image"></i> 文件: ${frame.filename}</p>
-                        </div>
-                    </div>
-                `;
-            });
+            const style = document.getElementById('copyStyle').value;
+            const provider = document.getElementById('aiProvider').value;
+            const useAi = provider !== 'local';
 
-            framesGrid.innerHTML = framesHTML;
+            // 切换到镜头文案Tab
+            document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+            document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+            document.querySelector('[data-tab="shotcopy"]').classList.add('active');
+            document.getElementById('shotcopyTab').classList.add('active');
+
+            // 显示加载
+            document.getElementById('analyzeLoading').style.display = 'block';
+            document.getElementById('shotCopyResult').style.display = 'none';
+            document.getElementById('shotCopyEmpty').style.display = 'none';
+            document.getElementById('analyzeBtn').disabled = true;
+
+            try {
+                const response = await fetch(API_BASE_URL + '/api/video/analyze-frames', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        frame_dir: currentFrameDir,
+                        use_ai: useAi,
+                        style: style,
+                        provider: provider || null
+                    })
+                });
+
+                const result = await response.json();
+
+                if (result.success && result.shot_copy_result) {
+                    displayShotCopy(result.shot_copy_result);
+                    showSuccess('镜头文案生成完成！分析了 ' + result.analyzed_frames + ' 帧');
+                } else {
+                    showError(result.message || result.error || '镜头文案生成失败');
+                    document.getElementById('shotCopyEmpty').style.display = 'block';
+                }
+            } catch (error) {
+                showError('AI分析失败: ' + error.message);
+                document.getElementById('shotCopyEmpty').style.display = 'block';
+            } finally {
+                document.getElementById('analyzeLoading').style.display = 'none';
+                document.getElementById('analyzeBtn').disabled = false;
+            }
+        });
+
+        // 显示帧图片
+        function displayFrames(result) {
+            const grid = document.getElementById('framesGrid');
+            if (!result.frames || result.frames.length === 0) {
+                grid.innerHTML = '<div style="text-align:center;padding:40px;color:#888;"><i class="fas fa-exclamation-triangle" style="font-size:3rem;margin-bottom:15px;"></i><p>未提取到帧图片</p></div>';
+                return;
+            }
+            let html = '';
+            result.frames.forEach((frame, index) => {
+                const url = frame.url ? (API_BASE_URL + frame.url) : (API_BASE_URL + '/frames/' + frame.filename);
+                const ts = (frame.timestamp || 0).toFixed(1);
+                html += '<div class="frame-card">';
+                html += '<img src="' + url + '" alt="帧 ' + (index+1) + '" loading="lazy">';
+                html += '<div class="frame-info">';
+                html += '<h4>帧 ' + (index+1) + '</h4>';
+                html += '<p><i class="fas fa-clock"></i> ' + ts + '秒</p>';
+                html += '</div></div>';
+            });
+            grid.innerHTML = html;
         }
 
-        // 显示/隐藏加载状态
+        // 显示镜头文案
+        function displayShotCopy(result) {
+            document.getElementById('shotCopyResult').style.display = 'block';
+            document.getElementById('shotCopyEmpty').style.display = 'none';
+
+            // 概述
+            document.getElementById('overviewText').textContent = result.overview;
+
+            // 镜头卡片
+            const cardsContainer = document.getElementById('shotCards');
+            let cardsHtml = '';
+
+            if (result.shot_copies && result.shot_copies.length > 0) {
+                result.shot_copies.forEach((shot, index) => {
+                    var tagsHtml = (shot.keywords || []).map(function(k) { return '<span class="tag">' + k + '</span>'; }).join('');
+                    var objectsHtml = (shot.objects || []).map(function(o) { return '<span class="tag" style="background:#e8f5e9;color:#2e7d32;">' + o + '</span>'; }).join('');
+
+                    cardsHtml += '<div class="shot-card">';
+                    cardsHtml += '<div class="shot-header">';
+                    cardsHtml += '<div class="shot-number">' + (index+1) + '</div>';
+                    var title = shot.shot_description ? shot.shot_description.substring(0, 60) + '...' : '镜头 ' + (index+1);
+                    cardsHtml += '<div class="shot-title">' + title + '</div>';
+                    cardsHtml += '</div>';
+                    cardsHtml += '<div class="shot-field"><span class="field-label">画面</span>' + (shot.shot_description || '无描述') + '</div>';
+                    cardsHtml += '<div class="shot-field"><span class="field-label narration">旁白</span>' + (shot.narration || '无旁白') + '</div>';
+                    cardsHtml += '<div class="shot-field"><span class="field-label camera">运镜</span>' + (shot.camera_movement || '固定镜头') + '</div>';
+                    cardsHtml += '<div class="shot-field"><span class="field-label transition">转场</span>' + (shot.transition || '直切') + '</div>';
+                    if (objectsHtml) cardsHtml += '<div class="tags">' + objectsHtml + '</div>';
+                    if (tagsHtml) cardsHtml += '<div class="tags">' + tagsHtml + '</div>';
+                    cardsHtml += '</div>';
+                });
+            } else {
+                cardsHtml = '<p style="text-align:center;color:#888;padding:20px;">暂无镜头文案数据</p>';
+            }
+
+            cardsContainer.innerHTML = cardsHtml;
+
+            // 完整文案
+            document.getElementById('fullCopyBox').textContent = result.full_copy || '无文案内容';
+        }
+
+        // 工具函数
         function showLoading(show) {
             document.getElementById('loadingSection').style.display = show ? 'block' : 'none';
             document.getElementById('framesGrid').style.display = show ? 'none' : 'grid';
         }
 
-        // 显示成功消息
         function showSuccess(message) {
             const alert = document.getElementById('successAlert');
             alert.textContent = message;
             alert.style.display = 'block';
-            setTimeout(() => {
-                alert.style.display = 'none';
-            }, 5000);
+            setTimeout(function() { alert.style.display = 'none'; }, 5000);
         }
 
-        // 显示错误消息
         function showError(message) {
             const alert = document.getElementById('errorAlert');
             alert.textContent = message;
             alert.style.display = 'block';
-            setTimeout(() => {
-                alert.style.display = 'none';
-            }, 5000);
+            setTimeout(function() { alert.style.display = 'none'; }, 5000);
         }
 
-        // 格式化文件大小
         function formatFileSize(bytes) {
             if (bytes === 0) return '0 Bytes';
             const k = 1024;
@@ -660,7 +704,7 @@
             return parseFloat((bytes / Math.pow(k, i)).toFixed(2)) + ' ' + sizes[i];
         }
 
-        // 初始化页面
+        // 初始化
         showLoading(false);
     </script>
 </body>

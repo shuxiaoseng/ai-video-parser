@@ -12,9 +12,21 @@ class Copywriter:
     """文案生成服务"""
     
     def __init__(self):
-        self.client = OpenAI(api_key=settings.OPENAI_API_KEY)
-        self.model = settings.OPENAI_MODEL
-        self.max_tokens = settings.OPENAI_MAX_TOKENS
+        try:
+            from openai import OpenAI
+            # 使用最小化参数初始化
+            init_params = {
+                "api_key": settings.OPENAI_API_KEY
+            }
+            self.client = OpenAI(**init_params)
+            self.model = settings.OPENAI_MODEL
+            self.max_tokens = settings.OPENAI_MAX_TOKENS
+        except Exception as e:
+            log_error(f"初始化Copywriter失败: {str(e)}")
+            # 设置默认值，即使初始化失败也允许使用默认文案
+            self.client = None
+            self.model = ""
+            self.max_tokens = 0
     
     def generate_copywriting(
         self,
@@ -26,6 +38,11 @@ class Copywriter:
     ) -> Copywriting:
         """生成文案"""
         try:
+            # 检查OpenAI客户端是否可用
+            if not self.client or not settings.OPENAI_API_KEY:
+                log_warning("OpenAI客户端不可用，使用默认文案生成")
+                return self._create_default_copywriting(scenes, style, target_audience)
+            
             # 构建Prompt
             prompt = PromptBuilder.build_copywriting_prompt(
                 scenes=scenes,

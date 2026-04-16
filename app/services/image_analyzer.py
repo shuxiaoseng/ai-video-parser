@@ -1,33 +1,44 @@
-import base64
 from pathlib import Path
 from typing import List, Dict, Any, Optional
-from openai import OpenAI
 import cv2
 import numpy as np
 
 from app.core.logger import log_info, log_error, log_debug
 from app.core.config import settings
 from app.models.schema import SceneAnalysis
+from app.services.ai_provider import AIProvider, AIManager, get_ai_manager, register_provider
 
 
-class ImageAnalyzer:
-    """图像分析服务"""
+class OpenAIImageAnalyzer(AIProvider):
+    """OpenAI图像分析器"""
     
     def __init__(self):
-        self.client = OpenAI(api_key=settings.OPENAI_API_KEY)
-        self.model = settings.OPENAI_MODEL
-        self.max_tokens = settings.OPENAI_MAX_TOKENS
-    
-    def encode_image_to_base64(self, image_path: Path) -> str:
-        """将图像编码为base64"""
         try:
-            with open(image_path, "rb") as image_file:
-                return base64.b64encode(image_file.read()).decode('utf-8')
+            from openai import OpenAI
+            # 使用最小化参数初始化，避免版本兼容性问题
+            init_params = {
+                "api_key": settings.OPENAI_API_KEY
+            }
+            
+            # 只传递必要的参数
+            self.client = OpenAI(**init_params)
+            self.model = settings.OPENAI_MODEL
+            self.max_tokens = settings.OPENAI_MAX_TOKENS
+            self._available = True
+            
+            # 测试连接
+            if settings.OPENAI_API_KEY:
+                # 简单测试，不实际调用API
+                log_info(f"OpenAI客户端初始化成功，模型: {self.model}")
+            else:
+                log_warning("OpenAI API密钥未配置，提供商将不可用")
+                self._available = False
+                
         except Exception as e:
-            log_error(f"Failed to encode image {image_path}: {str(e)}")
-            raise
+            log_error(f"初始化OpenAI客户端失败: {str(e)}")
+            self._available = False
     
-    def analyze_frame_with_openai(self, image_path: Path) -> Dict[str, Any]:
+    def analyze_image(self, image_path: Path, **kwargs) -> Dict[str, Any]:
         """使用OpenAI分析图像"""
         try:
             # 编码图像
@@ -68,47 +79,54 @@ confidence: 分析置信度(0-1)"""
                     }
                 ],
                 max_tokens=self.max_tokens,
-                temperature=0.3
+                temperature=0.3,
+                response_format={ "type": "json_object" }
             )
             
             # 解析响应
             content = response.choices[0].message.content
             
-            # 提取JSON部分（假设响应是JSON格式）
-            import json
-            import re
+            # 默认结果
+            default_result = {
+                "description": "",
+                "objects": [],
+                "actions": [],
+                "emotions": [],
+                "colors": [],
+                "keywords": [],
+                "confidence": 0.7
+            }
             
-            # 尝试找到JSON部分
-            json_match = re.search(r'\{.*\}', content, re.DOTALL)
-            if json_match:
-                json_str = json_match.group()
-                result = json.loads(json_str)
-            else:
-                # 如果找不到JSON，创建默认结果
-                result = {
-                    "description": content[:200],
-                    "objects": [],
-                    "actions": [],
-                    "emotions": [],
-                    "colors": [],
-                    "keywords": [],
-                    "confidence": 0.7
-                }
+            # 解析响应
+            result = self.parse_response(content, default_result)
             
-            log_debug(f"Analyzed image {image_path.name}: {result.get('description', '')[:50]}...")
+            log_debug(f"OpenAI分析图像 {image_path.name}: {result.get('description', '')[:50]}...")
             return result
             
         except Exception as e:
-            log_error(f"Failed to analyze image with OpenAI: {str(e)}")
+            log_error(f"OpenAI分析图像失败 {image_path}: {str(e)}")
             raise
     
-    def analyze_frame_with_cv(self, image_path: Path) -> Dict[str, Any]:
+    def get_provider_name(self) -> str:
+        return "openai"
+    
+    def is_available(self) -> bool:
+        return self._available and bool(settings.OPENAI_API_KEY)
+
+
+class LocalImageAnalyzer(AIProvider):
+    """本地图像分析器（使用OpenCV）"""
+    
+    def __init__(self):
+        self._available = True
+    
+    def analyze_image(self, image_path: Path, **kwargs) -> Dict[str, Any]:
         """使用OpenCV进行基础图像分析"""
         try:
             # 读取图像
             image = cv2.imread(str(image_path))
             if image is None:
-                raise ValueError(f"Cannot read image: {image_path}")
+                raise ValueError(f"无法读取图像: {image_path}")
             
             # 图像基本信息
             height, width, channels = image.shape
@@ -147,7 +165,7 @@ confidence: 分析置信度(0-1)"""
             return result
             
         except Exception as e:
-            log_error(f"Failed to analyze image with CV: {str(e)}")
+            log_error(f"本地分析图像失败 {image_path}: {str(e)}")
             raise
     
     def _detect_emotion_from_colors(self, hue: float, sat: float, val: float) -> List[str]:
@@ -217,7 +235,7 @@ confidence: 分析置信度(0-1)"""
             return dominant_colors
             
         except Exception as e:
-            log_error(f"Failed to get dominant colors: {str(e)}")
+            log_error(f"获取主要颜色失败: {str(e)}")
             return ["多种颜色"]
     
     def _generate_keywords(self, brightness: str, saturation: str, complexity: str) -> List[str]:
@@ -244,13 +262,46 @@ confidence: 分析置信度(0-1)"""
         
         return keywords
     
+    def get_provider_name(self) -> str:
+        return "local"
+    
+    def is_available(self) -> bool:
+        return self._available
+
+
+# 注册默认提供商
+try:
+    openai_provider = OpenAIImageAnalyzer()
+    register_provider(openai_provider)
+    log_info("OpenAI提供商注册成功")
+except Exception as e:
+    log_error(f"注册OpenAI提供商失败: {str(e)}")
+
+# 注册本地提供商
+try:
+    local_provider = LocalImageAnalyzer()
+    register_provider(local_provider)
+    log_info("本地提供商注册成功")
+except Exception as e:
+    log_error(f"注册本地提供商失败: {str(e)}")
+    
+
+
+class ImageAnalyzer:
+    """图像分析服务（兼容层）"""
+    
+    def __init__(self):
+        self.ai_manager = get_ai_manager()
+    
     def analyze_frame(self, image_path: Path, use_ai: bool = True) -> SceneAnalysis:
         """分析单帧图像"""
         try:
-            if use_ai and settings.OPENAI_API_KEY:
-                analysis_result = self.analyze_frame_with_openai(image_path)
+            if use_ai:
+                # 尝试使用AI分析
+                analysis_result = self.ai_manager.analyze_image(image_path)
             else:
-                analysis_result = self.analyze_frame_with_cv(image_path)
+                # 使用本地分析
+                analysis_result = self.ai_manager.analyze_image(image_path, preferred_provider="local")
             
             # 转换为SceneAnalysis对象
             scene_analysis = SceneAnalysis(
@@ -263,10 +314,14 @@ confidence: 分析置信度(0-1)"""
                 confidence=analysis_result.get("confidence", 0.5)
             )
             
+            # 记录使用的提供商
+            provider = analysis_result.get("provider", "unknown")
+            log_debug(f"分析图像 {image_path.name} 使用提供商: {provider}")
+            
             return scene_analysis
             
         except Exception as e:
-            log_error(f"Failed to analyze frame {image_path}: {str(e)}")
+            log_error(f"分析帧失败 {image_path}: {str(e)}")
             # 返回默认分析结果
             return SceneAnalysis(
                 description="图像分析失败",
@@ -287,7 +342,7 @@ confidence: 分析置信度(0-1)"""
                 analysis = self.analyze_frame(frame_path, use_ai)
                 analyses.append(analysis)
                 
-                log_debug(f"Analyzed frame {i+1}/{len(frame_paths)}: {frame_path.name}")
+                log_debug(f"分析帧 {i+1}/{len(frame_paths)}: {frame_path.name}")
                 
                 # 避免API速率限制
                 if use_ai and i < len(frame_paths) - 1:
@@ -295,7 +350,7 @@ confidence: 分析置信度(0-1)"""
                     time.sleep(0.5)  # 500ms间隔
                     
             except Exception as e:
-                log_error(f"Failed to analyze frame {frame_path}: {str(e)}")
+                log_error(f"分析帧失败 {frame_path}: {str(e)}")
                 # 添加默认分析
                 analyses.append(SceneAnalysis(
                     description="分析失败",
@@ -308,3 +363,50 @@ confidence: 分析置信度(0-1)"""
                 ))
         
         return analyses
+    
+    def get_available_providers(self) -> List[str]:
+        """获取可用的AI提供商"""
+        return self.ai_manager.get_available_providers()
+    
+    def set_preferred_provider(self, provider_name: str):
+        """设置首选提供商"""
+        # 这个方法可以被扩展来设置首选提供商
+        log_info(f"设置首选提供商: {provider_name}")
+    
+    def analyze_with_provider(self, image_path: Path, provider_name: str) -> SceneAnalysis:
+        """使用指定提供商分析图像"""
+        try:
+            analysis_result = self.ai_manager.analyze_image(image_path, preferred_provider=provider_name)
+            
+            scene_analysis = SceneAnalysis(
+                description=analysis_result.get("description", ""),
+                objects=analysis_result.get("objects", []),
+                actions=analysis_result.get("actions", []),
+                emotions=analysis_result.get("emotions", []),
+                colors=analysis_result.get("colors", []),
+                keywords=analysis_result.get("keywords", []),
+                confidence=analysis_result.get("confidence", 0.5)
+            )
+            
+            return scene_analysis
+            
+        except Exception as e:
+            log_error(f"使用提供商 {provider_name} 分析失败 {image_path}: {str(e)}")
+            # 返回默认分析结果
+            return SceneAnalysis(
+                description="图像分析失败",
+                objects=[],
+                actions=[],
+                emotions=[],
+                colors=[],
+                keywords=["分析失败"],
+                confidence=0.0
+            )
+
+
+# 创建默认实例
+_default_analyzer = ImageAnalyzer()
+
+def get_image_analyzer() -> ImageAnalyzer:
+    """获取默认图像分析器"""
+    return _default_analyzer

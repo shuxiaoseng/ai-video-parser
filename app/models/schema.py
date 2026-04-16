@@ -132,3 +132,47 @@ class ErrorResponse(BaseModel):
     detail: str
     error_code: str
     timestamp: datetime = Field(default_factory=datetime.now)
+
+
+class ShotCopy(BaseModel):
+    """单个镜头文案"""
+    shot_index: int
+    frame_path: str
+    frame_name: str
+    shot_description: str  # 镜头画面描述
+    narration: str  # 旁白文案
+    camera_movement: str  # 运镜建议
+    transition: str  # 转场建议
+    objects: List[str] = []
+    emotions: List[str] = []
+    colors: List[str] = []
+    keywords: List[str] = []
+    confidence: float = 0.0
+
+
+class ShotCopyResult(BaseModel):
+    """镜头文案完整结果"""
+    total_frames: int
+    analyzed_frames: int
+    overview: str  # 视频整体概述
+    shot_copies: List[ShotCopy]  # 每个镜头的文案
+    full_copy: str  # 完整文案文本
+    style: str = "detailed"
+
+
+class AnalyzeFramesRequest(BaseModel):
+    """分析帧请求"""
+    frame_dir: str  # 帧图片目录路径
+    use_ai: bool = True
+    style: str = "detailed"  # brief/detailed/creative
+    provider: Optional[str] = None  # 指定AI提供商
+
+
+class AnalyzeFramesResponse(BaseModel):
+    """分析帧响应"""
+    success: bool
+    message: str
+    total_frames: int
+    analyzed_frames: int
+    shot_copy_result: Optional[ShotCopyResult] = None
+    error: Optional[str] = None

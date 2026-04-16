@@ -12,6 +12,25 @@ class Settings(BaseSettings):
     OPENAI_MODEL: str = "gpt-4-vision-preview"
     OPENAI_MAX_TOKENS: int = 1000
     
+    # 百度AI配置
+    BAIDU_API_KEY: str = ""
+    BAIDU_SECRET_KEY: str = ""
+    BAIDU_IMAGE_ANALYSIS_URL: str = "https://aip.baidubce.com/rest/2.0/image-classify/v2/advanced_general"
+    
+    # 腾讯AI配置
+    TENCENT_SECRET_ID: str = ""
+    TENCENT_SECRET_KEY: str = ""
+    TENCENT_REGION: str = "ap-guangzhou"
+    
+    # AI提供商优先级
+    AI_PROVIDER_PRIORITY: list = ["openai", "baidu", "tencent", "local"]
+    
+    # AI分析配置
+    AI_ANALYSIS_ENABLED: bool = True
+    AI_REQUEST_TIMEOUT: int = 30  # 秒
+    AI_MAX_RETRIES: int = 3
+    AI_RETRY_DELAY: float = 1.0  # 秒
+    
     # 视频处理配置
     FRAME_EXTRACT_INTERVAL: float = 1.0  # 秒
     MAX_FRAMES: int = 100

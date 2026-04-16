@@ -612,3 +612,447 @@
 2026-04-15 16:40:08 | INFO     | app.core.logger:log_info:66 | Saved uploaded file to data/uploads/背景视频3_20260415_164008_d44dab15_video.mp4
 2026-04-15 16:40:09 | INFO     | app.core.logger:log_info:66 | Successfully extracted 5 frames from 背景视频3_20260415_164008_d44dab15_video.mp4
 2026-04-15 16:40:09 | INFO     | app.core.logger:log_info:66 | 成功提取5个视频帧从: 背景视频3_20260415_164008_d44dab15_video.mp4
+2026-04-16 16:30:04 | INFO     | app.core.logger:log_info:66 | 提取多个视频帧请求（新上传）: 背景视频2.mp4, 间隔: 1.0s, 最大帧数: 20
+2026-04-16 16:30:04 | INFO     | app.core.logger:log_info:66 | Saved uploaded file to data/uploads/背景视频2_20260416_163004_54611ca3_video.mp4
+2026-04-16 16:30:05 | INFO     | app.core.logger:log_info:66 | Successfully extracted 5 frames from 背景视频2_20260416_163004_54611ca3_video.mp4
+2026-04-16 16:30:05 | INFO     | app.core.logger:log_info:66 | 成功提取5个视频帧从: 背景视频2_20260416_163004_54611ca3_video.mp4
+2026-04-16 19:02:19 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-16 19:02:19 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-16 19:02:22 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-16 19:02:22 | INFO     | app.core.logger:log_info:66 | Cleaned up 2 old files from data/uploads
+2026-04-16 19:02:22 | INFO     | app.core.logger:log_info:66 | Cleaned up 24 old files from data/frames
+2026-04-16 19:02:22 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-16 19:02:22 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-16 19:02:22 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-16 19:02:22 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-16 19:02:39 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-16 19:02:39 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-16 19:02:41 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-16 19:02:41 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-16 19:02:41 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-16 19:02:41 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-16 19:02:41 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-16 19:02:41 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-16 19:02:41 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-16 19:03:14 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-16 19:03:14 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-16 19:03:15 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-16 19:03:15 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-16 19:03:15 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-16 19:03:15 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-16 19:03:15 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-16 19:03:15 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-16 19:03:15 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-16 19:04:29 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-16 19:04:29 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-16 19:04:30 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-16 19:04:30 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-16 19:04:30 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-16 19:04:30 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-16 19:04:30 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-16 19:04:30 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-16 19:04:30 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-16 19:04:41 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-16 19:04:41 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-16 19:04:42 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-16 19:04:42 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-16 19:04:42 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-16 19:04:42 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-16 19:04:42 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-16 19:04:42 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-16 19:04:42 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-16 19:05:42 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-16 19:05:42 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-16 19:05:43 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-16 19:05:43 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-16 19:05:43 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-16 19:05:43 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-16 19:05:43 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-16 19:05:43 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-16 19:05:43 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-16 19:07:53 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-16 19:07:53 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-16 19:07:53 | ERROR    | app.core.logger:log_error:76 | 初始化OpenAI客户端失败: Client.__init__() got an unexpected keyword argument 'proxies'
+2026-04-16 19:07:53 | INFO     | app.core.logger:log_info:66 | OpenAI提供商注册成功
+2026-04-16 19:07:53 | INFO     | app.core.logger:log_info:66 | 本地提供商注册成功
+2026-04-16 19:09:59 | ERROR    | app.core.logger:log_error:76 | 初始化OpenAI客户端失败: Client.__init__() got an unexpected keyword argument 'proxies'
+2026-04-16 19:09:59 | INFO     | app.core.logger:log_info:66 | OpenAI提供商注册成功
+2026-04-16 19:09:59 | INFO     | app.core.logger:log_info:66 | 本地提供商注册成功
+2026-04-16 19:09:59 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-16 19:09:59 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-16 19:09:59 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-16 19:09:59 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-16 19:09:59 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-16 19:09:59 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-16 19:09:59 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-16 19:10:24 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-16 19:10:24 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-16 19:10:24 | ERROR    | app.core.logger:log_error:76 | 初始化OpenAI客户端失败: Client.__init__() got an unexpected keyword argument 'proxies'
+2026-04-16 19:10:24 | INFO     | app.core.logger:log_info:66 | OpenAI提供商注册成功
+2026-04-16 19:10:24 | INFO     | app.core.logger:log_info:66 | 本地提供商注册成功
+2026-04-16 19:10:25 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-16 19:10:25 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-16 19:10:25 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-16 19:10:25 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-16 19:10:25 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-16 19:10:25 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-16 19:10:25 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-16 19:11:55 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-16 19:11:55 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-16 19:11:56 | ERROR    | app.core.logger:log_error:76 | 初始化OpenAI客户端失败: Client.__init__() got an unexpected keyword argument 'proxies'
+2026-04-16 19:11:56 | INFO     | app.core.logger:log_info:66 | OpenAI提供商注册成功
+2026-04-16 19:11:56 | INFO     | app.core.logger:log_info:66 | 本地提供商注册成功
+2026-04-16 19:11:57 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-16 19:11:57 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-16 19:11:57 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-16 19:11:57 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-16 19:11:57 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-16 19:11:57 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-16 19:11:57 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-16 19:13:11 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-16 19:13:11 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-16 19:13:12 | ERROR    | app.core.logger:log_error:76 | 初始化OpenAI客户端失败: Client.__init__() got an unexpected keyword argument 'proxies'
+2026-04-16 19:13:12 | INFO     | app.core.logger:log_info:66 | OpenAI提供商注册成功
+2026-04-16 19:13:12 | INFO     | app.core.logger:log_info:66 | 本地提供商注册成功
+2026-04-16 19:13:13 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-16 19:13:13 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-16 19:13:13 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-16 19:13:13 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-16 19:13:13 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-16 19:13:13 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-16 19:13:13 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-16 19:13:43 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-16 19:13:43 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-16 19:13:44 | ERROR    | app.core.logger:log_error:76 | 初始化OpenAI客户端失败: Client.__init__() got an unexpected keyword argument 'proxies'
+2026-04-16 19:13:44 | INFO     | app.core.logger:log_info:66 | OpenAI提供商注册成功
+2026-04-16 19:13:44 | INFO     | app.core.logger:log_info:66 | 本地提供商注册成功
+2026-04-16 19:13:44 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-16 19:13:44 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-16 19:13:44 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-16 19:13:44 | ERROR    | app.core.logger:log_error:76 | 初始化AI提供商失败: No module named 'requests'
+2026-04-16 19:13:44 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-16 19:13:44 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-16 19:13:44 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-16 19:13:44 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-16 19:15:17 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-16 19:15:17 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-16 19:15:18 | ERROR    | app.core.logger:log_error:76 | 初始化OpenAI客户端失败: Client.__init__() got an unexpected keyword argument 'proxies'
+2026-04-16 19:15:18 | INFO     | app.core.logger:log_info:66 | OpenAI提供商注册成功
+2026-04-16 19:15:18 | INFO     | app.core.logger:log_info:66 | 本地提供商注册成功
+2026-04-16 19:15:19 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-16 19:15:19 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-16 19:15:19 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-16 19:15:19 | ERROR    | app.core.logger:log_error:76 | 初始化AI提供商失败: No module named 'requests'
+2026-04-16 19:15:19 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-16 19:15:19 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-16 19:15:19 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-16 19:15:19 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-16 19:27:17 | INFO     | app.core.logger:log_info:66 | 贪婪算法去重: 5 -> 1 帧
+2026-04-16 19:27:18 | INFO     | app.core.logger:log_info:66 | Clustered 5 frames into 1 clusters
+2026-04-16 19:27:19 | INFO     | app.core.logger:log_info:66 | 聚类算法去重: 5 -> 1 帧
+2026-04-16 19:27:20 | INFO     | app.core.logger:log_info:66 | 贪婪算法去重: 5 -> 1 帧
+2026-04-16 19:27:21 | INFO     | app.core.logger:log_info:66 | Clustered 5 frames into 1 clusters
+2026-04-16 19:27:21 | ERROR    | app.core.logger:log_error:76 | 初始化OpenAI客户端失败: __init__() got an unexpected keyword argument 'proxies'
+2026-04-16 19:27:21 | INFO     | app.core.logger:log_info:66 | OpenAI提供商注册成功
+2026-04-16 19:27:21 | INFO     | app.core.logger:log_info:66 | 本地提供商注册成功
+2026-04-16 19:27:21 | INFO     | app.core.logger:log_info:66 | 使用首选提供商分析图像: local
+2026-04-16 19:27:40 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-16 19:27:40 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-16 19:27:41 | ERROR    | app.core.logger:log_error:76 | 初始化OpenAI客户端失败: Client.__init__() got an unexpected keyword argument 'proxies'
+2026-04-16 19:27:41 | INFO     | app.core.logger:log_info:66 | OpenAI提供商注册成功
+2026-04-16 19:27:41 | INFO     | app.core.logger:log_info:66 | 本地提供商注册成功
+2026-04-16 19:27:42 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-16 19:27:42 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-16 19:27:42 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-16 19:27:42 | ERROR    | app.core.logger:log_error:76 | 初始化AI提供商失败: No module named 'requests'
+2026-04-16 19:27:42 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-16 19:27:42 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-16 19:27:42 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-16 19:27:42 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-16 19:32:21 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-16 19:32:21 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-16 19:32:22 | ERROR    | app.core.logger:log_error:76 | 初始化OpenAI客户端失败: Client.__init__() got an unexpected keyword argument 'proxies'
+2026-04-16 19:32:22 | INFO     | app.core.logger:log_info:66 | OpenAI提供商注册成功
+2026-04-16 19:32:22 | INFO     | app.core.logger:log_info:66 | 本地提供商注册成功
+2026-04-16 19:32:23 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-16 19:32:23 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-16 19:32:23 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-16 19:32:23 | ERROR    | app.core.logger:log_error:76 | 初始化AI提供商失败: No module named 'requests'
+2026-04-16 19:32:23 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-16 19:32:23 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-16 19:32:23 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-16 19:32:23 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-16 19:33:17 | INFO     | app.core.logger:log_info:66 | Extracting frames from test_video.mp4 with interval 0.5s
+2026-04-16 19:33:18 | INFO     | app.core.logger:log_info:66 | Successfully extracted 10 frames from test_video.mp4
+2026-04-16 19:33:18 | INFO     | app.core.logger:log_info:66 | Successfully extracted 10 frames
+2026-04-16 19:33:21 | INFO     | app.core.logger:log_info:66 | 贪婪算法去重: 10 -> 1 帧
+2026-04-16 19:33:23 | INFO     | app.core.logger:log_info:66 | Clustered 10 frames into 1 clusters
+2026-04-16 19:33:23 | ERROR    | app.core.logger:log_error:76 | 初始化OpenAI客户端失败: __init__() got an unexpected keyword argument 'proxies'
+2026-04-16 19:33:23 | INFO     | app.core.logger:log_info:66 | OpenAI提供商注册成功
+2026-04-16 19:33:23 | INFO     | app.core.logger:log_info:66 | 本地提供商注册成功
+2026-04-16 19:33:23 | INFO     | app.core.logger:log_info:66 | Grouped 3 frames into 1 scenes
+2026-04-16 19:33:23 | INFO     | app.core.logger:log_info:66 | Built 1 scenes from 3 frames
+2026-04-16 19:33:23 | INFO     | app.core.logger:log_info:66 | Generated 1 script sections
+2026-04-16 19:34:10 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-16 19:34:10 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-16 19:34:11 | ERROR    | app.core.logger:log_error:76 | 初始化OpenAI客户端失败: Client.__init__() got an unexpected keyword argument 'proxies'
+2026-04-16 19:34:11 | INFO     | app.core.logger:log_info:66 | OpenAI提供商注册成功
+2026-04-16 19:34:11 | INFO     | app.core.logger:log_info:66 | 本地提供商注册成功
+2026-04-16 19:34:12 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-16 19:34:12 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-16 19:34:12 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-16 19:34:12 | ERROR    | app.core.logger:log_error:76 | 初始化AI提供商失败: No module named 'requests'
+2026-04-16 19:34:12 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-16 19:34:12 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-16 19:34:12 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-16 19:34:12 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-16 19:34:23 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-16 19:34:23 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-16 19:34:24 | ERROR    | app.core.logger:log_error:76 | 初始化OpenAI客户端失败: Client.__init__() got an unexpected keyword argument 'proxies'
+2026-04-16 19:34:24 | INFO     | app.core.logger:log_info:66 | OpenAI提供商注册成功
+2026-04-16 19:34:24 | INFO     | app.core.logger:log_info:66 | 本地提供商注册成功
+2026-04-16 19:34:25 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-16 19:34:25 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-16 19:34:25 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-16 19:34:25 | ERROR    | app.core.logger:log_error:76 | 初始化AI提供商失败: No module named 'requests'
+2026-04-16 19:34:25 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-16 19:34:25 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-16 19:34:25 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-16 19:34:25 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-16 19:34:52 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-16 19:34:52 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-16 19:34:53 | ERROR    | app.core.logger:log_error:76 | 初始化OpenAI客户端失败: Client.__init__() got an unexpected keyword argument 'proxies'
+2026-04-16 19:34:53 | INFO     | app.core.logger:log_info:66 | OpenAI提供商注册成功
+2026-04-16 19:34:53 | INFO     | app.core.logger:log_info:66 | 本地提供商注册成功
+2026-04-16 19:34:54 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-16 19:34:54 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-16 19:34:54 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-16 19:34:54 | ERROR    | app.core.logger:log_error:76 | 初始化AI提供商失败: No module named 'requests'
+2026-04-16 19:34:54 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-16 19:34:54 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-16 19:34:54 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-16 19:34:54 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-16 19:38:42 | INFO     | app.core.logger:log_info:66 | Extracting frames from test_video.mp4 with interval 0.5s
+2026-04-16 19:38:43 | INFO     | app.core.logger:log_info:66 | Successfully extracted 10 frames from test_video.mp4
+2026-04-16 19:38:43 | INFO     | app.core.logger:log_info:66 | Successfully extracted 10 frames
+2026-04-16 19:38:46 | INFO     | app.core.logger:log_info:66 | 贪婪算法去重: 10 -> 1 帧
+2026-04-16 19:38:48 | INFO     | app.core.logger:log_info:66 | Clustered 10 frames into 1 clusters
+2026-04-16 19:38:48 | ERROR    | app.core.logger:log_error:76 | 初始化OpenAI客户端失败: __init__() got an unexpected keyword argument 'proxies'
+2026-04-16 19:38:48 | INFO     | app.core.logger:log_info:66 | OpenAI提供商注册成功
+2026-04-16 19:38:48 | INFO     | app.core.logger:log_info:66 | 本地提供商注册成功
+2026-04-16 19:38:48 | INFO     | app.core.logger:log_info:66 | Grouped 3 frames into 1 scenes
+2026-04-16 19:38:48 | INFO     | app.core.logger:log_info:66 | Built 1 scenes from 3 frames
+2026-04-16 19:38:48 | INFO     | app.core.logger:log_info:66 | Generated 1 script sections
+2026-04-16 19:38:48 | ERROR    | app.core.logger:log_error:76 | 初始化Copywriter失败: __init__() got an unexpected keyword argument 'proxies'
+2026-04-16 19:38:48 | ERROR    | app.core.logger:log_error:76 | Failed to generate copywriting: name 'log_warning' is not defined
+2026-04-16 19:48:48 | INFO     | app.core.logger:log_info:66 | 提取多个视频帧请求（新上传）: 背景视频1.mp4, 间隔: 1.0s, 最大帧数: 20
+2026-04-16 19:48:48 | INFO     | app.core.logger:log_info:66 | Saved uploaded file to data/uploads/背景视频1_20260416_194848_6296523e_video.mp4
+2026-04-16 19:48:49 | INFO     | app.core.logger:log_info:66 | Successfully extracted 5 frames from 背景视频1_20260416_194848_6296523e_video.mp4
+2026-04-16 19:48:49 | INFO     | app.core.logger:log_info:66 | 成功提取5个视频帧从: 背景视频1_20260416_194848_6296523e_video.mp4
+2026-04-16 20:10:28 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-16 20:10:28 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-16 20:10:29 | ERROR    | app.core.logger:log_error:76 | 初始化OpenAI客户端失败: Client.__init__() got an unexpected keyword argument 'proxies'
+2026-04-16 20:10:29 | INFO     | app.core.logger:log_info:66 | OpenAI提供商注册成功
+2026-04-16 20:10:29 | INFO     | app.core.logger:log_info:66 | 本地提供商注册成功
+2026-04-16 20:10:30 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-16 20:10:30 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-16 20:10:30 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-16 20:10:30 | ERROR    | app.core.logger:log_error:76 | 初始化AI提供商失败: No module named 'requests'
+2026-04-16 20:10:30 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-16 20:10:30 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-16 20:10:30 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-16 20:10:30 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-16 20:10:35 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-16 20:10:35 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-16 20:10:36 | ERROR    | app.core.logger:log_error:76 | 初始化OpenAI客户端失败: Client.__init__() got an unexpected keyword argument 'proxies'
+2026-04-16 20:10:36 | INFO     | app.core.logger:log_info:66 | OpenAI提供商注册成功
+2026-04-16 20:10:36 | INFO     | app.core.logger:log_info:66 | 本地提供商注册成功
+2026-04-16 20:10:36 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-16 20:10:36 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-16 20:10:36 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-16 20:10:36 | ERROR    | app.core.logger:log_error:76 | 初始化AI提供商失败: No module named 'requests'
+2026-04-16 20:10:36 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-16 20:10:36 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-16 20:10:36 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-16 20:10:36 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-16 20:10:49 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-16 20:10:49 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-16 20:10:50 | ERROR    | app.core.logger:log_error:76 | 初始化OpenAI客户端失败: Client.__init__() got an unexpected keyword argument 'proxies'
+2026-04-16 20:10:50 | INFO     | app.core.logger:log_info:66 | OpenAI提供商注册成功
+2026-04-16 20:10:50 | INFO     | app.core.logger:log_info:66 | 本地提供商注册成功
+2026-04-16 20:10:51 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-16 20:10:51 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-16 20:10:51 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-16 20:10:51 | ERROR    | app.core.logger:log_error:76 | 初始化AI提供商失败: No module named 'requests'
+2026-04-16 20:10:51 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-16 20:10:51 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-16 20:10:51 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-16 20:10:51 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-16 20:11:03 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-16 20:11:03 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-16 20:11:04 | ERROR    | app.core.logger:log_error:76 | 初始化OpenAI客户端失败: Client.__init__() got an unexpected keyword argument 'proxies'
+2026-04-16 20:11:04 | INFO     | app.core.logger:log_info:66 | OpenAI提供商注册成功
+2026-04-16 20:11:04 | INFO     | app.core.logger:log_info:66 | 本地提供商注册成功
+2026-04-16 20:11:05 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-16 20:11:05 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-16 20:11:05 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-16 20:11:05 | ERROR    | app.core.logger:log_error:76 | 初始化AI提供商失败: No module named 'requests'
+2026-04-16 20:11:05 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-16 20:11:05 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-16 20:11:05 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-16 20:11:05 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-16 20:11:32 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-16 20:11:32 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-16 20:11:32 | ERROR    | app.core.logger:log_error:76 | 初始化OpenAI客户端失败: Client.__init__() got an unexpected keyword argument 'proxies'
+2026-04-16 20:11:32 | INFO     | app.core.logger:log_info:66 | OpenAI提供商注册成功
+2026-04-16 20:11:32 | INFO     | app.core.logger:log_info:66 | 本地提供商注册成功
+2026-04-16 20:11:33 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-16 20:11:33 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-16 20:11:33 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-16 20:11:33 | ERROR    | app.core.logger:log_error:76 | 初始化AI提供商失败: No module named 'requests'
+2026-04-16 20:11:33 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-16 20:11:33 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-16 20:11:33 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-16 20:11:33 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-16 20:15:51 | INFO     | app.core.logger:log_info:66 | OpenAI客户端初始化成功，模型: gpt-4-vision-preview
+2026-04-16 20:15:51 | INFO     | app.core.logger:log_info:66 | OpenAI提供商注册成功
+2026-04-16 20:15:51 | INFO     | app.core.logger:log_info:66 | 本地提供商注册成功
+2026-04-16 20:16:45 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-16 20:16:45 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-16 20:16:46 | ERROR    | app.core.logger:log_error:76 | 初始化OpenAI客户端失败: Client.__init__() got an unexpected keyword argument 'proxies'
+2026-04-16 20:16:46 | INFO     | app.core.logger:log_info:66 | OpenAI提供商注册成功
+2026-04-16 20:16:46 | INFO     | app.core.logger:log_info:66 | 本地提供商注册成功
+2026-04-16 20:16:47 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-16 20:16:47 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-16 20:16:47 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-16 20:16:47 | ERROR    | app.core.logger:log_error:76 | 初始化AI提供商失败: No module named 'requests'
+2026-04-16 20:16:47 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-16 20:16:47 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-16 20:16:47 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-16 20:16:47 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-16 20:17:01 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-16 20:17:01 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-16 20:17:02 | ERROR    | app.core.logger:log_error:76 | 初始化OpenAI客户端失败: Client.__init__() got an unexpected keyword argument 'proxies'
+2026-04-16 20:17:02 | INFO     | app.core.logger:log_info:66 | OpenAI提供商注册成功
+2026-04-16 20:17:02 | INFO     | app.core.logger:log_info:66 | 本地提供商注册成功
+2026-04-16 20:17:03 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-16 20:17:03 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-16 20:17:03 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-16 20:17:03 | ERROR    | app.core.logger:log_error:76 | 初始化AI提供商失败: No module named 'requests'
+2026-04-16 20:17:03 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-16 20:17:03 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-16 20:17:03 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-16 20:17:03 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-16 20:17:11 | INFO     | app.core.logger:log_info:66 | OpenAI客户端初始化成功，模型: gpt-4-vision-preview
+2026-04-16 20:17:11 | INFO     | app.core.logger:log_info:66 | OpenAI提供商注册成功
+2026-04-16 20:17:11 | INFO     | app.core.logger:log_info:66 | 本地提供商注册成功
+2026-04-16 20:17:11 | INFO     | app.core.logger:log_info:66 | 开始分析 3 帧图片, AI模式: False
+2026-04-16 20:17:11 | INFO     | app.core.logger:log_info:66 | 使用首选提供商分析图像: local
+2026-04-16 20:17:11 | INFO     | app.core.logger:log_info:66 | 使用首选提供商分析图像: local
+2026-04-16 20:17:11 | INFO     | app.core.logger:log_info:66 | 使用首选提供商分析图像: local
+2026-04-16 20:17:11 | INFO     | app.core.logger:log_info:66 | 帧分析完成: 3/3 成功
+2026-04-16 20:17:11 | INFO     | app.core.logger:log_info:66 | 开始生成镜头文案, 风格: brief, 帧数: 3
+2026-04-16 20:17:11 | INFO     | app.core.logger:log_info:66 | 镜头文案生成完成: 3 个镜头
+2026-04-16 20:17:11 | INFO     | app.core.logger:log_info:66 | 开始生成镜头文案, 风格: detailed, 帧数: 3
+2026-04-16 20:17:11 | INFO     | app.core.logger:log_info:66 | 镜头文案生成完成: 3 个镜头
+2026-04-16 20:17:11 | INFO     | app.core.logger:log_info:66 | 开始生成镜头文案, 风格: creative, 帧数: 3
+2026-04-16 20:17:11 | INFO     | app.core.logger:log_info:66 | 镜头文案生成完成: 3 个镜头
+2026-04-16 20:17:11 | INFO     | app.core.logger:log_info:66 | 一站式处理: 3 帧图片 → 镜头文案
+2026-04-16 20:17:11 | INFO     | app.core.logger:log_info:66 | 开始分析 3 帧图片, AI模式: False
+2026-04-16 20:17:11 | INFO     | app.core.logger:log_info:66 | 使用首选提供商分析图像: local
+2026-04-16 20:17:11 | INFO     | app.core.logger:log_info:66 | 使用首选提供商分析图像: local
+2026-04-16 20:17:11 | INFO     | app.core.logger:log_info:66 | 使用首选提供商分析图像: local
+2026-04-16 20:17:11 | INFO     | app.core.logger:log_info:66 | 帧分析完成: 3/3 成功
+2026-04-16 20:17:11 | INFO     | app.core.logger:log_info:66 | 开始生成镜头文案, 风格: detailed, 帧数: 3
+2026-04-16 20:17:11 | INFO     | app.core.logger:log_info:66 | 镜头文案生成完成: 3 个镜头
+2026-04-16 20:17:11 | INFO     | app.core.logger:log_info:66 | 一站式处理完成: 3 帧已分析, 3 个镜头文案
+2026-04-16 20:17:11 | INFO     | app.core.logger:log_info:66 | 开始分析帧图片: 目录=/var/folders/rh/m92gmqxd4ws_rrynq96xxwbh0000gn/T/tmp5sjsxz2k/frames, 帧数=3, AI=False, 风格=detailed
+2026-04-16 20:17:11 | INFO     | app.core.logger:log_info:66 | 一站式处理: 3 帧图片 → 镜头文案
+2026-04-16 20:17:11 | INFO     | app.core.logger:log_info:66 | 开始分析 3 帧图片, AI模式: False
+2026-04-16 20:17:11 | INFO     | app.core.logger:log_info:66 | 使用首选提供商分析图像: local
+2026-04-16 20:17:11 | INFO     | app.core.logger:log_info:66 | 使用首选提供商分析图像: local
+2026-04-16 20:17:11 | INFO     | app.core.logger:log_info:66 | 使用首选提供商分析图像: local
+2026-04-16 20:17:11 | INFO     | app.core.logger:log_info:66 | 帧分析完成: 3/3 成功
+2026-04-16 20:17:11 | INFO     | app.core.logger:log_info:66 | 开始生成镜头文案, 风格: detailed, 帧数: 3
+2026-04-16 20:17:11 | INFO     | app.core.logger:log_info:66 | 镜头文案生成完成: 3 个镜头
+2026-04-16 20:17:11 | INFO     | app.core.logger:log_info:66 | 一站式处理完成: 3 帧已分析, 3 个镜头文案
+2026-04-16 20:17:11 | INFO     | app.core.logger:log_info:66 | 帧分析完成: 3/3 帧已分析
+2026-04-16 22:39:59 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-16 22:39:59 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-16 22:40:00 | ERROR    | app.core.logger:log_error:76 | 初始化OpenAI客户端失败: Client.__init__() got an unexpected keyword argument 'proxies'
+2026-04-16 22:40:00 | INFO     | app.core.logger:log_info:66 | OpenAI提供商注册成功
+2026-04-16 22:40:00 | INFO     | app.core.logger:log_info:66 | 本地提供商注册成功
+2026-04-16 22:40:01 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-16 22:40:01 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-16 22:40:01 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-16 22:40:01 | ERROR    | app.core.logger:log_error:76 | 初始化AI提供商失败: No module named 'requests'
+2026-04-16 22:40:01 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-16 22:40:01 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-16 22:40:01 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-16 22:40:01 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-16 22:50:40 | INFO     | app.core.logger:log_info:66 | 提取多个视频帧请求（新上传）: 背景视频2.mp4, 间隔: 1.0s, 最大帧数: 20
+2026-04-16 22:50:40 | INFO     | app.core.logger:log_info:66 | Saved uploaded file to data/uploads/背景视频2_20260416_225040_62fd8422_video.mp4
+2026-04-16 22:50:40 | INFO     | app.core.logger:log_info:66 | Successfully extracted 5 frames from 背景视频2_20260416_225040_62fd8422_video.mp4
+2026-04-16 22:50:40 | INFO     | app.core.logger:log_info:66 | 成功提取5个视频帧从: 背景视频2_20260416_225040_62fd8422_video.mp4
+2026-04-16 22:50:43 | INFO     | app.core.logger:log_info:66 | 开始分析帧图片: 目录=data/frames/背景视频2_20260416_225040_62fd8422_video, 帧数=5, AI=True, 风格=detailed
+2026-04-16 22:50:43 | INFO     | app.core.logger:log_info:66 | 一站式处理: 5 帧图片 → 镜头文案
+2026-04-16 22:50:43 | INFO     | app.core.logger:log_info:66 | 开始分析 5 帧图片, AI模式: True
+2026-04-16 22:50:43 | INFO     | app.core.logger:log_info:66 | 尝试使用提供商分析图像: local
+2026-04-16 22:50:43 | INFO     | app.core.logger:log_info:66 | 提供商 local 分析成功
+2026-04-16 22:50:44 | INFO     | app.core.logger:log_info:66 | 尝试使用提供商分析图像: local
+2026-04-16 22:50:44 | INFO     | app.core.logger:log_info:66 | 提供商 local 分析成功
+2026-04-16 22:50:44 | INFO     | app.core.logger:log_info:66 | 尝试使用提供商分析图像: local
+2026-04-16 22:50:44 | INFO     | app.core.logger:log_info:66 | 提供商 local 分析成功
+2026-04-16 22:50:45 | INFO     | app.core.logger:log_info:66 | 尝试使用提供商分析图像: local
+2026-04-16 22:50:45 | INFO     | app.core.logger:log_info:66 | 提供商 local 分析成功
+2026-04-16 22:50:45 | INFO     | app.core.logger:log_info:66 | 尝试使用提供商分析图像: local
+2026-04-16 22:50:45 | INFO     | app.core.logger:log_info:66 | 提供商 local 分析成功
+2026-04-16 22:50:45 | INFO     | app.core.logger:log_info:66 | 帧分析完成: 5/5 成功
+2026-04-16 22:50:45 | INFO     | app.core.logger:log_info:66 | 开始生成镜头文案, 风格: detailed, 帧数: 5
+2026-04-16 22:50:45 | INFO     | app.core.logger:log_info:66 | 镜头文案生成完成: 5 个镜头
+2026-04-16 22:50:45 | INFO     | app.core.logger:log_info:66 | 一站式处理完成: 5 帧已分析, 5 个镜头文案
+2026-04-16 22:50:45 | INFO     | app.core.logger:log_info:66 | 帧分析完成: 5/5 帧已分析
+2026-04-16 22:50:48 | INFO     | app.core.logger:log_info:66 | 开始分析帧图片: 目录=data/frames/背景视频2_20260416_225040_62fd8422_video, 帧数=5, AI=True, 风格=detailed
+2026-04-16 22:50:48 | INFO     | app.core.logger:log_info:66 | 一站式处理: 5 帧图片 → 镜头文案
+2026-04-16 22:50:48 | INFO     | app.core.logger:log_info:66 | 开始分析 5 帧图片, AI模式: True
+2026-04-16 22:50:48 | INFO     | app.core.logger:log_info:66 | 尝试使用提供商分析图像: local
+2026-04-16 22:50:48 | INFO     | app.core.logger:log_info:66 | 提供商 local 分析成功
+2026-04-16 22:50:48 | INFO     | app.core.logger:log_info:66 | 尝试使用提供商分析图像: local
+2026-04-16 22:50:48 | INFO     | app.core.logger:log_info:66 | 提供商 local 分析成功
+2026-04-16 22:50:49 | INFO     | app.core.logger:log_info:66 | 尝试使用提供商分析图像: local
+2026-04-16 22:50:49 | INFO     | app.core.logger:log_info:66 | 提供商 local 分析成功
+2026-04-16 22:50:49 | INFO     | app.core.logger:log_info:66 | 尝试使用提供商分析图像: local
+2026-04-16 22:50:49 | INFO     | app.core.logger:log_info:66 | 提供商 local 分析成功
+2026-04-16 22:50:50 | INFO     | app.core.logger:log_info:66 | 尝试使用提供商分析图像: local
+2026-04-16 22:50:50 | INFO     | app.core.logger:log_info:66 | 提供商 local 分析成功
+2026-04-16 22:50:50 | INFO     | app.core.logger:log_info:66 | 帧分析完成: 5/5 成功
+2026-04-16 22:50:50 | INFO     | app.core.logger:log_info:66 | 开始生成镜头文案, 风格: detailed, 帧数: 5
+2026-04-16 22:50:50 | INFO     | app.core.logger:log_info:66 | 镜头文案生成完成: 5 个镜头
+2026-04-16 22:50:50 | INFO     | app.core.logger:log_info:66 | 一站式处理完成: 5 帧已分析, 5 个镜头文案
+2026-04-16 22:50:50 | INFO     | app.core.logger:log_info:66 | 帧分析完成: 5/5 帧已分析
+2026-04-16 22:50:58 | INFO     | app.core.logger:log_info:66 | 开始分析帧图片: 目录=data/frames/背景视频2_20260416_225040_62fd8422_video, 帧数=5, AI=False, 风格=creative
+2026-04-16 22:50:58 | INFO     | app.core.logger:log_info:66 | 一站式处理: 5 帧图片 → 镜头文案
+2026-04-16 22:50:58 | INFO     | app.core.logger:log_info:66 | 开始分析 5 帧图片, AI模式: False
+2026-04-16 22:50:58 | INFO     | app.core.logger:log_info:66 | 使用首选提供商分析图像: local
+2026-04-16 22:50:58 | INFO     | app.core.logger:log_info:66 | 使用首选提供商分析图像: local
+2026-04-16 22:50:58 | INFO     | app.core.logger:log_info:66 | 使用首选提供商分析图像: local
+2026-04-16 22:50:58 | INFO     | app.core.logger:log_info:66 | 使用首选提供商分析图像: local
+2026-04-16 22:50:58 | INFO     | app.core.logger:log_info:66 | 使用首选提供商分析图像: local
+2026-04-16 22:50:58 | INFO     | app.core.logger:log_info:66 | 帧分析完成: 5/5 成功
+2026-04-16 22:50:58 | INFO     | app.core.logger:log_info:66 | 开始生成镜头文案, 风格: creative, 帧数: 5
+2026-04-16 22:50:58 | INFO     | app.core.logger:log_info:66 | 镜头文案生成完成: 5 个镜头
+2026-04-16 22:50:58 | INFO     | app.core.logger:log_info:66 | 一站式处理完成: 5 帧已分析, 5 个镜头文案
+2026-04-16 22:50:58 | INFO     | app.core.logger:log_info:66 | 帧分析完成: 5/5 帧已分析
+2026-04-16 22:52:59 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-16 22:52:59 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-16 22:53:00 | ERROR    | app.core.logger:log_error:76 | 初始化OpenAI客户端失败: Client.__init__() got an unexpected keyword argument 'proxies'
+2026-04-16 22:53:00 | INFO     | app.core.logger:log_info:66 | OpenAI提供商注册成功
+2026-04-16 22:53:00 | INFO     | app.core.logger:log_info:66 | 本地提供商注册成功
+2026-04-16 22:53:01 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-16 22:53:01 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-16 22:53:01 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-16 22:53:01 | ERROR    | app.core.logger:log_error:76 | 初始化AI提供商失败: No module named 'requests'
+2026-04-16 22:53:01 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-16 22:53:01 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-16 22:53:01 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-16 22:53:01 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成

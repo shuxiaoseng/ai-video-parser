@@ -14,9 +14,11 @@ from app.services.image_analyzer import ImageAnalyzer
 from app.services.cluster import FrameCluster
 from app.services.scene_builder import SceneBuilder
 from app.services.copywriter import Copywriter
+from app.services.shot_copywriter import ShotCopywriter
 from app.models.schema import (
     UploadResponse, TaskStatusResponse, TaskStatus,
-    VideoAnalysisResult, VideoInfo, CopywritingStyle
+    VideoAnalysisResult, VideoInfo, CopywritingStyle,
+    AnalyzeFramesRequest, AnalyzeFramesResponse, ShotCopyResult
 )
 
 router = APIRouter(prefix="/api/video", tags=["video"])
@@ -339,6 +341,110 @@ async def process_video_task(
         tasks[task_id]["progress"] = 0.0
         tasks[task_id]["message"] = f"处理失败：{str(e)}"
         tasks[task_id]["error"] = str(e)
+
+
+@router.post("/analyze-frames", response_model=AnalyzeFramesResponse)
+async def analyze_frames(request: AnalyzeFramesRequest):
+    """
+    分析已有的帧图片，生成镜头文案
+    
+    流程：
+    1. 读取指定目录下的帧图片
+    2. 调用第三方API分析每帧内容
+    3. 整合分析结果，生成镜头文案
+    
+    Args:
+        request: 分析请求参数
+    
+    Returns:
+        包含镜头文案的分析结果
+    """
+    try:
+        frame_dir = Path(request.frame_dir)
+        
+        # 验证目录
+        if not frame_dir.exists():
+            # 尝试相对于FRAME_DIR的路径
+            abs_dir = settings.FRAME_DIR / request.frame_dir
+            if abs_dir.exists():
+                frame_dir = abs_dir
+            else:
+                raise HTTPException(
+                    status_code=404, 
+                    detail=f"帧图片目录不存在: {request.frame_dir}"
+                )
+        
+        # 收集帧图片
+        image_extensions = {'.jpg', '.jpeg', '.png', '.bmp', '.webp'}
+        frame_paths = sorted([
+            p for p in frame_dir.iterdir() 
+            if p.is_file() and p.suffix.lower() in image_extensions
+        ])
+        
+        if not frame_paths:
+            raise HTTPException(
+                status_code=404, 
+                detail=f"目录中没有找到图片文件: {frame_dir}"
+            )
+        
+        log_info(f"开始分析帧图片: 目录={frame_dir}, 帧数={len(frame_paths)}, AI={request.use_ai}, 风格={request.style}")
+        
+        # 创建镜头文案生成器
+        shot_copywriter = ShotCopywriter(provider=request.provider)
+        
+        # 一站式处理：帧图片 → 分析 → 镜头文案
+        result = shot_copywriter.process_frames_to_copy(
+            frame_paths=frame_paths,
+            use_ai=request.use_ai,
+            style=request.style
+        )
+        
+        log_info(f"帧分析完成: {result.analyzed_frames}/{result.total_frames} 帧已分析")
+        
+        return AnalyzeFramesResponse(
+            success=True,
+            message=f"成功分析 {result.analyzed_frames}/{result.total_frames} 帧并生成镜头文案",
+            total_frames=result.total_frames,
+            analyzed_frames=result.analyzed_frames,
+            shot_copy_result=result
+        )
+        
+    except HTTPException:
+        raise
+    except Exception as e:
+        log_error(f"分析帧失败: {str(e)}")
+        return AnalyzeFramesResponse(
+            success=False,
+            message=f"分析帧失败: {str(e)}",
+            total_frames=0,
+            analyzed_frames=0,
+            error=str(e)
+        )
+
+
+@router.get("/analyze-frames-status")
+async def get_analyze_status():
+    """获取AI分析服务状态"""
+    try:
+        from app.services.image_analyzer import get_image_analyzer
+        analyzer = get_image_analyzer()
+        
+        available_providers = analyzer.get_available_providers()
+        
+        return {
+            "available_providers": available_providers,
+            "ai_analysis_enabled": settings.AI_ANALYSIS_ENABLED,
+            "default_provider": available_providers[0] if available_providers else None,
+            "status": "ready" if available_providers else "no_providers"
+        }
+    except Exception as e:
+        log_error(f"获取分析状态失败: {str(e)}")
+        return {
+            "available_providers": [],
+            "ai_analysis_enabled": False,
+            "status": "error",
+            "error": str(e)
+        }
 
 
 @router.post("/extract-frame")

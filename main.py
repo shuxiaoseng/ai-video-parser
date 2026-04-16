@@ -51,6 +51,24 @@ async def startup_event():
     FileUtils.cleanup_old_files(settings.UPLOAD_DIR, hours=settings.TEMP_FILE_CLEANUP_HOURS)
     FileUtils.cleanup_old_files(settings.FRAME_DIR, hours=settings.TEMP_FILE_CLEANUP_HOURS)
     
+    # 初始化AI提供商
+    try:
+        # 导入所有AI提供商（触发注册）
+        from app.services import image_analyzer, baidu_ai_provider, tencent_ai_provider
+        
+        # 获取可用的AI提供商
+        from app.services.image_analyzer import get_image_analyzer
+        analyzer = get_image_analyzer()
+        available_providers = analyzer.get_available_providers()
+        
+        log_info(f"可用的AI提供商: {', '.join(available_providers)}")
+        
+        if not available_providers:
+            log_warning("没有可用的AI提供商，图像分析功能将受限")
+        
+    except Exception as e:
+        log_error(f"初始化AI提供商失败: {str(e)}")
+    
     log_info(f"上传目录: {settings.UPLOAD_DIR}")
     log_info(f"帧目录: {settings.FRAME_DIR}")
     log_info(f"服务地址: http://{settings.HOST}:{settings.PORT}")
