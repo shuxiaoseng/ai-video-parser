@@ -49,18 +49,6 @@ def main():
     """主函数"""
     print("=== AI Video Parser 启动器 ===")
     
-    # 检查依赖
-    missing = check_dependencies()
-    if missing:
-        print(f"缺少依赖包: {', '.join(missing)}")
-        choice = input("是否安装依赖？ (y/n): ")
-        if choice.lower() == 'y':
-            if not install_dependencies():
-                return 1
-        else:
-            print("请手动安装依赖: pip install -r requirements.txt")
-            return 1
-    
     # 检查环境变量
     env_file = ".env"
     if not os.path.exists(env_file):

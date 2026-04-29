@@ -22,8 +22,14 @@ class Settings(BaseSettings):
     TENCENT_SECRET_KEY: str = ""
     TENCENT_REGION: str = "ap-guangzhou"
     
+    # MiniMax AI配置
+    MINIMAX_API_KEY: str = ""
+    MINIMAX_MODEL: str = "MiniMax-M2.7"
+    MINIMAX_API_BASE: str = "https://api.minimax.chat/v1"
+    MINIMAX_MAX_TOKENS: int = 1000
+    
     # AI提供商优先级
-    AI_PROVIDER_PRIORITY: list = ["openai", "baidu", "tencent", "local"]
+    AI_PROVIDER_PRIORITY: list = ["minimax", "openai", "baidu", "tencent", "local"]
     
     # AI分析配置
     AI_ANALYSIS_ENABLED: bool = True

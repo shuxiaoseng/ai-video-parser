@@ -271,6 +271,14 @@ class LocalImageAnalyzer(AIProvider):
 
 # 注册默认提供商
 try:
+    from app.services.minimax_ai_provider import MiniMaxImageAnalyzer
+    minimax_provider = MiniMaxImageAnalyzer()
+    register_provider(minimax_provider)
+    log_info("MiniMax提供商注册成功")
+except Exception as e:
+    log_error(f"注册MiniMax提供商失败: {str(e)}")
+
+try:
     openai_provider = OpenAIImageAnalyzer()
     register_provider(openai_provider)
     log_info("OpenAI提供商注册成功")

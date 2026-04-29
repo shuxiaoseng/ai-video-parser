@@ -69,9 +69,39 @@ ai-video-parser/
 
 ## 快速开始
 
-### 1. 安装依赖
+### ⚠️ Python版本要求
+**强烈推荐使用 Python 3.11 或 3.12**
+
+当前版本的依赖库在某些 Python 版本上可能存在编译问题。建议使用 Python 3.11 或 3.12 以获得最佳兼容性。
+
 ```bash
+# 检查你的 Python 版本
+python3 --version
+
+# 如果需要安装 Python 3.11/3.12 (macOS)
+brew install python@3.11
+# 或者
+brew install python@3.12
+```
+
+### 1. 创建虚拟环境并安装依赖
+```bash
+# 使用 Python 3.11/3.12 创建虚拟环境
+/usr/local/bin/python3.11 -m venv venv
+# 或者（取决于你的 Python 安装位置）
+/opt/homebrew/bin/python3.11 -m venv venv
+# 或者
+/usr/local/bin/python3.12 -m venv venv
+
+# 激活虚拟环境
+source venv/bin/activate
+
+# 升级 pip 并安装依赖
+pip install --upgrade pip
 pip install -r requirements.txt
+
+# 验证安装
+python -c "import fastapi; import cv2; import pydantic; print('✅ 所有依赖安装成功！')"
 ```
 
 ### 2. 环境配置
@@ -100,6 +130,29 @@ http://127.0.0.1:8999
 
 ### 5. API文档
 访问 `http://127.0.0.1:8999/docs` 查看Swagger文档。
+
+## 常见问题
+
+### Python版本问题
+如果你遇到 `externally-managed-environment` 错误或依赖安装失败：
+1. 确保使用虚拟环境
+2. 强烈建议使用 Python 3.11 或 3.12
+3. 查看系统上可用的 Python 版本：
+   ```bash
+   ls -la /usr/local/bin/python* 
+   ls -la /opt/homebrew/bin/python*
+   ```
+
+### 依赖安装失败
+如果某些包安装失败：
+```bash
+# 使用国内镜像（可选）
+pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
+
+# 或者安装特定版本
+pip install fastapi==0.109.0
+pip install pydantic==2.6.0
+```
 
 ## API接口
 

@@ -1056,3 +1056,268 @@
 2026-04-16 22:53:01 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
 2026-04-16 22:53:01 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
 2026-04-16 22:53:01 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-16 23:18:23 | INFO     | app.core.logger:log_info:66 | 开始分析帧图片: 目录=data/frames/背景视频2_20260416_225040_62fd8422_video, 帧数=5, AI=True, 风格=creative
+2026-04-16 23:18:23 | INFO     | app.core.logger:log_info:66 | 一站式处理: 5 帧图片 → 镜头文案
+2026-04-16 23:18:23 | INFO     | app.core.logger:log_info:66 | 开始分析 5 帧图片, AI模式: True
+2026-04-16 23:18:23 | INFO     | app.core.logger:log_info:66 | 尝试使用提供商分析图像: local
+2026-04-16 23:18:24 | INFO     | app.core.logger:log_info:66 | 提供商 local 分析成功
+2026-04-16 23:18:24 | INFO     | app.core.logger:log_info:66 | 尝试使用提供商分析图像: local
+2026-04-16 23:18:24 | INFO     | app.core.logger:log_info:66 | 提供商 local 分析成功
+2026-04-16 23:18:25 | INFO     | app.core.logger:log_info:66 | 尝试使用提供商分析图像: local
+2026-04-16 23:18:25 | INFO     | app.core.logger:log_info:66 | 提供商 local 分析成功
+2026-04-16 23:18:25 | INFO     | app.core.logger:log_info:66 | 尝试使用提供商分析图像: local
+2026-04-16 23:18:25 | INFO     | app.core.logger:log_info:66 | 提供商 local 分析成功
+2026-04-16 23:18:26 | INFO     | app.core.logger:log_info:66 | 尝试使用提供商分析图像: local
+2026-04-16 23:18:26 | INFO     | app.core.logger:log_info:66 | 提供商 local 分析成功
+2026-04-16 23:18:26 | INFO     | app.core.logger:log_info:66 | 帧分析完成: 5/5 成功
+2026-04-16 23:18:26 | INFO     | app.core.logger:log_info:66 | 开始生成镜头文案, 风格: creative, 帧数: 5
+2026-04-16 23:18:26 | INFO     | app.core.logger:log_info:66 | 镜头文案生成完成: 5 个镜头
+2026-04-16 23:18:26 | INFO     | app.core.logger:log_info:66 | 一站式处理完成: 5 帧已分析, 5 个镜头文案
+2026-04-16 23:18:26 | INFO     | app.core.logger:log_info:66 | 帧分析完成: 5/5 帧已分析
+2026-04-16 23:26:28 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-16 23:26:28 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-16 23:26:30 | ERROR    | app.core.logger:log_error:76 | 初始化OpenAI客户端失败: Client.__init__() got an unexpected keyword argument 'proxies'
+2026-04-16 23:26:30 | INFO     | app.core.logger:log_info:66 | OpenAI提供商注册成功
+2026-04-16 23:26:30 | INFO     | app.core.logger:log_info:66 | 本地提供商注册成功
+2026-04-16 23:26:31 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-16 23:26:31 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-16 23:26:31 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-16 23:26:31 | ERROR    | app.core.logger:log_error:76 | 初始化AI提供商失败: No module named 'requests'
+2026-04-16 23:26:31 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-16 23:26:31 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-16 23:26:31 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-16 23:26:31 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-16 23:27:52 | INFO     | app.core.logger:log_info:66 | OpenAI客户端初始化成功，模型: gpt-4-vision-preview
+2026-04-16 23:27:52 | INFO     | app.core.logger:log_info:66 | OpenAI提供商注册成功
+2026-04-16 23:27:52 | INFO     | app.core.logger:log_info:66 | 本地提供商注册成功
+2026-04-16 23:28:20 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-16 23:28:20 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-16 23:28:22 | ERROR    | app.core.logger:log_error:76 | 初始化OpenAI客户端失败: Client.__init__() got an unexpected keyword argument 'proxies'
+2026-04-16 23:28:22 | INFO     | app.core.logger:log_info:66 | OpenAI提供商注册成功
+2026-04-16 23:28:22 | INFO     | app.core.logger:log_info:66 | 本地提供商注册成功
+2026-04-16 23:28:23 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-16 23:28:23 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-16 23:28:23 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-16 23:28:23 | ERROR    | app.core.logger:log_error:76 | 初始化AI提供商失败: No module named 'requests'
+2026-04-16 23:28:23 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-16 23:28:23 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-16 23:28:23 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-16 23:28:23 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-16 23:29:00 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-16 23:29:00 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-16 23:29:01 | ERROR    | app.core.logger:log_error:76 | 初始化OpenAI客户端失败: Client.__init__() got an unexpected keyword argument 'proxies'
+2026-04-16 23:29:01 | INFO     | app.core.logger:log_info:66 | OpenAI提供商注册成功
+2026-04-16 23:29:01 | INFO     | app.core.logger:log_info:66 | 本地提供商注册成功
+2026-04-16 23:29:02 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-16 23:29:02 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-16 23:29:02 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-16 23:29:02 | ERROR    | app.core.logger:log_error:76 | 初始化AI提供商失败: No module named 'requests'
+2026-04-16 23:29:02 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-16 23:29:02 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-16 23:29:02 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-16 23:29:02 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-17 09:58:25 | INFO     | app.core.logger:log_info:66 | OpenAI客户端初始化成功，模型: gpt-4-vision-preview
+2026-04-17 09:58:25 | INFO     | app.core.logger:log_info:66 | OpenAI提供商注册成功
+2026-04-17 09:58:25 | INFO     | app.core.logger:log_info:66 | 本地提供商注册成功
+2026-04-17 09:58:25 | INFO     | app.core.logger:log_info:66 | OpenAI客户端初始化成功，模型: gpt-4-vision-preview
+2026-04-17 13:20:18 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-17 13:20:18 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-17 13:20:21 | ERROR    | app.core.logger:log_error:76 | 初始化OpenAI客户端失败: Client.__init__() got an unexpected keyword argument 'proxies'
+2026-04-17 13:20:21 | INFO     | app.core.logger:log_info:66 | OpenAI提供商注册成功
+2026-04-17 13:20:21 | INFO     | app.core.logger:log_info:66 | 本地提供商注册成功
+2026-04-17 13:20:22 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-17 13:20:22 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-17 13:20:22 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-17 13:20:22 | ERROR    | app.core.logger:log_error:76 | 初始化AI提供商失败: No module named 'requests'
+2026-04-17 13:20:22 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-17 13:20:22 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-17 13:20:22 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-17 13:20:22 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-29 12:39:17 | INFO     | app.core.logger:log_info:66 | OpenAI客户端初始化成功，模型: gpt-4-vision-preview
+2026-04-29 12:39:17 | INFO     | app.core.logger:log_info:66 | OpenAI提供商注册成功
+2026-04-29 12:39:17 | INFO     | app.core.logger:log_info:66 | 本地提供商注册成功
+2026-04-29 12:39:52 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-29 12:39:52 | INFO     | app.core.logger:log_info:66 | Cleaned up 3 old files from data/uploads
+2026-04-29 12:39:52 | INFO     | app.core.logger:log_info:66 | Cleaned up 15 old files from data/frames
+2026-04-29 12:39:52 | INFO     | app.core.logger:log_info:66 | 百度AI提供商注册成功
+2026-04-29 12:39:52 | INFO     | app.core.logger:log_info:66 | 腾讯AI提供商配置不完整，将不可用
+2026-04-29 12:39:52 | INFO     | app.core.logger:log_info:66 | 腾讯AI提供商注册成功
+2026-04-29 12:39:52 | INFO     | app.core.logger:log_info:66 | 可用的AI提供商: openai, local
+2026-04-29 12:39:52 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-29 12:39:52 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-29 12:39:52 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-29 12:39:52 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-29 13:09:45 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-29 13:09:45 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-29 13:09:46 | INFO     | app.core.logger:log_info:66 | OpenAI客户端初始化成功，模型: gpt-4-vision-preview
+2026-04-29 13:09:46 | INFO     | app.core.logger:log_info:66 | OpenAI提供商注册成功
+2026-04-29 13:09:46 | INFO     | app.core.logger:log_info:66 | 本地提供商注册成功
+2026-04-29 13:09:47 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-29 13:09:47 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-29 13:09:47 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-29 13:09:47 | INFO     | app.core.logger:log_info:66 | 百度AI提供商注册成功
+2026-04-29 13:09:47 | INFO     | app.core.logger:log_info:66 | 腾讯AI提供商配置不完整，将不可用
+2026-04-29 13:09:47 | INFO     | app.core.logger:log_info:66 | 腾讯AI提供商注册成功
+2026-04-29 13:09:47 | INFO     | app.core.logger:log_info:66 | 可用的AI提供商: openai, local
+2026-04-29 13:09:47 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-29 13:09:47 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-29 13:09:47 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-29 13:09:47 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-29 13:10:05 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-29 13:10:05 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-29 13:10:06 | INFO     | app.core.logger:log_info:66 | OpenAI客户端初始化成功，模型: gpt-4-vision-preview
+2026-04-29 13:10:06 | INFO     | app.core.logger:log_info:66 | OpenAI提供商注册成功
+2026-04-29 13:10:06 | INFO     | app.core.logger:log_info:66 | 本地提供商注册成功
+2026-04-29 13:10:06 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-29 13:10:06 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-29 13:10:06 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-29 13:10:06 | INFO     | app.core.logger:log_info:66 | 百度AI提供商注册成功
+2026-04-29 13:10:06 | INFO     | app.core.logger:log_info:66 | 腾讯AI提供商配置不完整，将不可用
+2026-04-29 13:10:06 | INFO     | app.core.logger:log_info:66 | 腾讯AI提供商注册成功
+2026-04-29 13:10:06 | INFO     | app.core.logger:log_info:66 | 可用的AI提供商: openai, local
+2026-04-29 13:10:06 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-29 13:10:06 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-29 13:10:06 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-29 13:10:06 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-29 13:10:31 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-29 13:10:31 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-29 13:10:32 | INFO     | app.core.logger:log_info:66 | MiniMax客户端初始化成功，模型: MiniMax-VL-01
+2026-04-29 13:10:32 | INFO     | app.core.logger:log_info:66 | MiniMax提供商注册成功
+2026-04-29 13:10:32 | INFO     | app.core.logger:log_info:66 | OpenAI客户端初始化成功，模型: gpt-4-vision-preview
+2026-04-29 13:10:32 | INFO     | app.core.logger:log_info:66 | OpenAI提供商注册成功
+2026-04-29 13:10:32 | INFO     | app.core.logger:log_info:66 | 本地提供商注册成功
+2026-04-29 13:10:33 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-29 13:10:33 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-29 13:10:33 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-29 13:10:33 | INFO     | app.core.logger:log_info:66 | 百度AI提供商注册成功
+2026-04-29 13:10:33 | INFO     | app.core.logger:log_info:66 | 腾讯AI提供商配置不完整，将不可用
+2026-04-29 13:10:33 | INFO     | app.core.logger:log_info:66 | 腾讯AI提供商注册成功
+2026-04-29 13:10:33 | INFO     | app.core.logger:log_info:66 | 可用的AI提供商: minimax, openai, local
+2026-04-29 13:10:33 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-29 13:10:33 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-29 13:10:33 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-29 13:10:33 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-29 18:02:44 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-29 18:02:44 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-29 18:02:46 | INFO     | app.core.logger:log_info:66 | MiniMax客户端初始化成功，模型: MiniMax-VL-01
+2026-04-29 18:02:46 | INFO     | app.core.logger:log_info:66 | MiniMax提供商注册成功
+2026-04-29 18:02:46 | INFO     | app.core.logger:log_info:66 | OpenAI客户端初始化成功，模型: gpt-4-vision-preview
+2026-04-29 18:02:46 | INFO     | app.core.logger:log_info:66 | OpenAI提供商注册成功
+2026-04-29 18:02:46 | INFO     | app.core.logger:log_info:66 | 本地提供商注册成功
+2026-04-29 18:02:47 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-29 18:02:47 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-29 18:02:47 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-29 18:02:47 | INFO     | app.core.logger:log_info:66 | 百度AI提供商注册成功
+2026-04-29 18:02:47 | INFO     | app.core.logger:log_info:66 | 腾讯AI提供商配置不完整，将不可用
+2026-04-29 18:02:47 | INFO     | app.core.logger:log_info:66 | 腾讯AI提供商注册成功
+2026-04-29 18:02:47 | INFO     | app.core.logger:log_info:66 | 可用的AI提供商: minimax, openai, local
+2026-04-29 18:02:47 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-29 18:02:47 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-29 18:02:47 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-29 18:02:47 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-29 18:03:24 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-29 18:03:24 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-29 18:03:25 | INFO     | app.core.logger:log_info:66 | MiniMax客户端初始化成功，模型: MiniMax-M2.7
+2026-04-29 18:03:25 | INFO     | app.core.logger:log_info:66 | MiniMax提供商注册成功
+2026-04-29 18:03:25 | INFO     | app.core.logger:log_info:66 | OpenAI客户端初始化成功，模型: gpt-4-vision-preview
+2026-04-29 18:03:25 | INFO     | app.core.logger:log_info:66 | OpenAI提供商注册成功
+2026-04-29 18:03:25 | INFO     | app.core.logger:log_info:66 | 本地提供商注册成功
+2026-04-29 18:03:26 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-29 18:03:26 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-29 18:03:26 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-29 18:03:26 | INFO     | app.core.logger:log_info:66 | 百度AI提供商注册成功
+2026-04-29 18:03:26 | INFO     | app.core.logger:log_info:66 | 腾讯AI提供商配置不完整，将不可用
+2026-04-29 18:03:26 | INFO     | app.core.logger:log_info:66 | 腾讯AI提供商注册成功
+2026-04-29 18:03:26 | INFO     | app.core.logger:log_info:66 | 可用的AI提供商: minimax, openai, local
+2026-04-29 18:03:26 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-29 18:03:26 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-29 18:03:26 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-29 18:03:26 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-29 18:53:05 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-29 18:53:05 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-29 18:53:07 | INFO     | app.core.logger:log_info:66 | MiniMax客户端初始化成功，模型: MiniMax-M2.7
+2026-04-29 18:53:07 | INFO     | app.core.logger:log_info:66 | MiniMax提供商注册成功
+2026-04-29 18:53:07 | INFO     | app.core.logger:log_info:66 | OpenAI客户端初始化成功，模型: gpt-4-vision-preview
+2026-04-29 18:53:07 | INFO     | app.core.logger:log_info:66 | OpenAI提供商注册成功
+2026-04-29 18:53:07 | INFO     | app.core.logger:log_info:66 | 本地提供商注册成功
+2026-04-29 18:53:08 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-29 18:53:08 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-29 18:53:08 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-29 18:53:08 | INFO     | app.core.logger:log_info:66 | 百度AI提供商注册成功
+2026-04-29 18:53:08 | INFO     | app.core.logger:log_info:66 | 腾讯AI提供商配置不完整，将不可用
+2026-04-29 18:53:08 | INFO     | app.core.logger:log_info:66 | 腾讯AI提供商注册成功
+2026-04-29 18:53:08 | INFO     | app.core.logger:log_info:66 | 可用的AI提供商: minimax, openai, local
+2026-04-29 18:53:08 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-29 18:53:08 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-29 18:53:08 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-29 18:53:08 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-29 18:56:05 | INFO     | app.core.logger:log_info:66 | AI Video Parser 关闭中...
+2026-04-29 18:56:05 | INFO     | app.core.logger:log_info:66 | AI Video Parser 已关闭
+2026-04-29 18:56:08 | INFO     | app.core.logger:log_info:66 | MiniMax客户端初始化成功，模型: MiniMax-M2.7
+2026-04-29 18:56:08 | INFO     | app.core.logger:log_info:66 | MiniMax提供商注册成功
+2026-04-29 18:56:08 | INFO     | app.core.logger:log_info:66 | OpenAI客户端初始化成功，模型: gpt-4-vision-preview
+2026-04-29 18:56:08 | INFO     | app.core.logger:log_info:66 | OpenAI提供商注册成功
+2026-04-29 18:56:08 | INFO     | app.core.logger:log_info:66 | 本地提供商注册成功
+2026-04-29 18:56:09 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动中...
+2026-04-29 18:56:09 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/uploads
+2026-04-29 18:56:09 | INFO     | app.core.logger:log_info:66 | Cleaned up 0 old files from data/frames
+2026-04-29 18:56:09 | INFO     | app.core.logger:log_info:66 | 百度AI提供商注册成功
+2026-04-29 18:56:09 | INFO     | app.core.logger:log_info:66 | 腾讯AI提供商配置不完整，将不可用
+2026-04-29 18:56:09 | INFO     | app.core.logger:log_info:66 | 腾讯AI提供商注册成功
+2026-04-29 18:56:09 | INFO     | app.core.logger:log_info:66 | 可用的AI提供商: minimax, openai, local
+2026-04-29 18:56:09 | INFO     | app.core.logger:log_info:66 | 上传目录: data/uploads
+2026-04-29 18:56:09 | INFO     | app.core.logger:log_info:66 | 帧目录: data/frames
+2026-04-29 18:56:09 | INFO     | app.core.logger:log_info:66 | 服务地址: http://127.0.0.1:8999
+2026-04-29 18:56:09 | INFO     | app.core.logger:log_info:66 | AI Video Parser 启动完成
+2026-04-29 19:04:25 | INFO     | app.core.logger:log_info:66 | 提取多个视频帧请求（新上传）: 下载 (3).mp4, 间隔: 1.0s, 最大帧数: 20
+2026-04-29 19:04:25 | INFO     | app.core.logger:log_info:66 | Saved uploaded file to data/uploads/下载 (3)_20260429_190425_58c6df50_video.mp4
+2026-04-29 19:04:59 | INFO     | app.core.logger:log_info:66 | Successfully extracted 20 frames from 下载 (3)_20260429_190425_58c6df50_video.mp4
+2026-04-29 19:04:59 | INFO     | app.core.logger:log_info:66 | 成功提取20个视频帧从: 下载 (3)_20260429_190425_58c6df50_video.mp4
+2026-04-29 19:05:59 | INFO     | app.core.logger:log_info:66 | 开始分析帧图片: 目录=data/frames/下载 (3)_20260429_190425_58c6df50_video, 帧数=20, AI=True, 风格=detailed
+2026-04-29 19:05:59 | INFO     | app.core.logger:log_info:66 | 一站式处理: 20 帧图片 → 镜头文案
+2026-04-29 19:05:59 | INFO     | app.core.logger:log_info:66 | 开始分析 20 帧图片, AI模式: True
+2026-04-29 19:05:59 | INFO     | app.core.logger:log_info:66 | 尝试使用提供商分析图像: minimax
+2026-04-29 19:06:08 | INFO     | app.core.logger:log_info:66 | 提供商 minimax 分析成功
+2026-04-29 19:06:09 | INFO     | app.core.logger:log_info:66 | 尝试使用提供商分析图像: minimax
+2026-04-29 19:06:16 | INFO     | app.core.logger:log_info:66 | 提供商 minimax 分析成功
+2026-04-29 19:06:16 | INFO     | app.core.logger:log_info:66 | 尝试使用提供商分析图像: minimax
+2026-04-29 19:06:22 | INFO     | app.core.logger:log_info:66 | 提供商 minimax 分析成功
+2026-04-29 19:06:22 | INFO     | app.core.logger:log_info:66 | 尝试使用提供商分析图像: minimax
+2026-04-29 19:06:32 | INFO     | app.core.logger:log_info:66 | 提供商 minimax 分析成功
+2026-04-29 19:06:32 | INFO     | app.core.logger:log_info:66 | 尝试使用提供商分析图像: minimax
+2026-04-29 19:06:40 | INFO     | app.core.logger:log_info:66 | 提供商 minimax 分析成功
+2026-04-29 19:06:41 | INFO     | app.core.logger:log_info:66 | 尝试使用提供商分析图像: minimax
+2026-04-29 19:06:49 | INFO     | app.core.logger:log_info:66 | 提供商 minimax 分析成功
+2026-04-29 19:06:49 | INFO     | app.core.logger:log_info:66 | 尝试使用提供商分析图像: minimax
+2026-04-29 19:06:57 | INFO     | app.core.logger:log_info:66 | 提供商 minimax 分析成功
+2026-04-29 19:06:57 | INFO     | app.core.logger:log_info:66 | 尝试使用提供商分析图像: minimax
+2026-04-29 19:07:02 | INFO     | app.core.logger:log_info:66 | 提供商 minimax 分析成功
+2026-04-29 19:07:02 | INFO     | app.core.logger:log_info:66 | 尝试使用提供商分析图像: minimax
+2026-04-29 19:07:10 | INFO     | app.core.logger:log_info:66 | 提供商 minimax 分析成功
+2026-04-29 19:07:11 | INFO     | app.core.logger:log_info:66 | 尝试使用提供商分析图像: minimax
+2026-04-29 19:07:15 | INFO     | app.core.logger:log_info:66 | 提供商 minimax 分析成功
+2026-04-29 19:07:16 | INFO     | app.core.logger:log_info:66 | 尝试使用提供商分析图像: minimax
+2026-04-29 19:07:26 | INFO     | app.core.logger:log_info:66 | 提供商 minimax 分析成功
+2026-04-29 19:07:27 | INFO     | app.core.logger:log_info:66 | 尝试使用提供商分析图像: minimax
+2026-04-29 19:07:31 | INFO     | app.core.logger:log_info:66 | 提供商 minimax 分析成功
+2026-04-29 19:07:31 | INFO     | app.core.logger:log_info:66 | 尝试使用提供商分析图像: minimax
+2026-04-29 19:07:40 | INFO     | app.core.logger:log_info:66 | 提供商 minimax 分析成功
+2026-04-29 19:07:41 | INFO     | app.core.logger:log_info:66 | 尝试使用提供商分析图像: minimax
+2026-04-29 19:07:47 | INFO     | app.core.logger:log_info:66 | 提供商 minimax 分析成功
+2026-04-29 19:07:47 | INFO     | app.core.logger:log_info:66 | 尝试使用提供商分析图像: minimax
+2026-04-29 19:07:51 | INFO     | app.core.logger:log_info:66 | 提供商 minimax 分析成功
+2026-04-29 19:07:52 | INFO     | app.core.logger:log_info:66 | 尝试使用提供商分析图像: minimax
+2026-04-29 19:07:58 | INFO     | app.core.logger:log_info:66 | 提供商 minimax 分析成功
+2026-04-29 19:07:59 | INFO     | app.core.logger:log_info:66 | 尝试使用提供商分析图像: minimax
+2026-04-29 19:08:04 | INFO     | app.core.logger:log_info:66 | 提供商 minimax 分析成功
+2026-04-29 19:08:05 | INFO     | app.core.logger:log_info:66 | 尝试使用提供商分析图像: minimax
+2026-04-29 19:08:14 | INFO     | app.core.logger:log_info:66 | 提供商 minimax 分析成功
+2026-04-29 19:08:15 | INFO     | app.core.logger:log_info:66 | 尝试使用提供商分析图像: minimax
+2026-04-29 19:08:23 | INFO     | app.core.logger:log_info:66 | 提供商 minimax 分析成功
+2026-04-29 19:08:24 | INFO     | app.core.logger:log_info:66 | 尝试使用提供商分析图像: minimax
+2026-04-29 19:08:30 | INFO     | app.core.logger:log_info:66 | 提供商 minimax 分析成功
+2026-04-29 19:08:30 | INFO     | app.core.logger:log_info:66 | 帧分析完成: 20/20 成功
+2026-04-29 19:08:30 | INFO     | app.core.logger:log_info:66 | 开始生成镜头文案, 风格: detailed, 帧数: 20
+2026-04-29 19:08:30 | INFO     | app.core.logger:log_info:66 | 镜头文案生成完成: 20 个镜头
+2026-04-29 19:08:30 | INFO     | app.core.logger:log_info:66 | 一站式处理完成: 20 帧已分析, 20 个镜头文案
+2026-04-29 19:08:30 | INFO     | app.core.logger:log_info:66 | 帧分析完成: 20/20 帧已分析
