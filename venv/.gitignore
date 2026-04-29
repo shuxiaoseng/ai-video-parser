@@ -1,0 +1,21 @@
+# 虚拟环境
+venv/
+.venv/
+
+# Python 缓存文件
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+
+# 日志文件
+logs/
+*.log
+
+# 环境变量文件
+.env
+.env.local
+
+# 数据文件（按需保留）
+data/
